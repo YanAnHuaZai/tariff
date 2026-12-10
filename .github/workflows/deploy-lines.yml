@@ -1,0 +1,58 @@
+name: deploy-lines
+
+# 多线路部署脚手架
+# ------------------------------------------------------------------
+# GitHub Pages：push main 即发布（现状，无需本工作流）。
+# Cloudflare Pages：本工作流部署（需下面的 Secrets/Variables）。
+# EdgeOne Pages：请在腾讯云 EdgeOne 控制台用「Git 集成」直接绑定本仓库，
+#               构建产物目录填仓库根（无构建命令），无需本工作流。
+#
+# 启用 CF Pages 需要：
+#   Secrets   CLOUDFLARE_API_TOKEN   （具备 Pages 编辑权限的 API Token）
+#             CLOUDFLARE_ACCOUNT_ID
+#   Variables CLOUDFLARE_PAGES_PROJECT（已在 CF 控制台创建好的 Pages 项目名）
+# 未配置以上任一项时，本工作流会打印提示并跳过，不会报错。
+#
+# 说明：仓库约 289MiB / 7000+ 文件，且 data/ 每小时变动。默认只允许“手动触发”，
+#       避免每次数据提交都全量上传。需要 push 自动部署时，取消下面 push 段注释即可。
+# ------------------------------------------------------------------
+
+on:
+  workflow_dispatch:
+  # push:
+  #   branches: [main]
+
+concurrency:
+  group: deploy-lines
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  cf-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 组装静态产物（排除超限 apk 与 git 元数据）
+        run: |
+          mkdir -p "$RUNNER_TEMP/dist"
+          rsync -a \
+            --exclude '.git' --exclude '.github' --exclude 'apk' --exclude '*.apk' \
+            ./ "$RUNNER_TEMP/dist/"
+          echo "文件数: $(find "$RUNNER_TEMP/dist" -type f | wc -l)"
+          echo "最大文件: $(find "$RUNNER_TEMP/dist" -type f -printf '%s %p\n' | sort -rn | head -1)"
+
+      - name: 部署到 Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$CF_PROJECT" ]; then
+            echo "未配置 CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_PAGES_PROJECT，跳过 CF Pages 部署"
+            exit 0
+          fi
+          npx --yes wrangler@3 pages deploy "$RUNNER_TEMP/dist" \
+            --project-name "$CF_PROJECT" --branch main --commit-dirty=true

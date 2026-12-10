@@ -1,0 +1,174 @@
+name: Unicom Fetch & Build
+# 中国联通资费抓取（全国 + 31 省），产物提交到 lt/data
+#
+# 定时：主站（mobile-build.yml）每轮会派发一次；本站自带 2 小时 cron 兜底。
+# 以前只靠主站派发，主站轮次被平台延迟漂移到非整点后，本站数据「还不够旧」就被
+# 闸门跳过，联通连续 3 小时不更新。独立 cron + 数据年龄闸门（单轮 75 分钟，阈值取
+# 100 分钟）既保节拍，又不会两轮叠在并发组里互踩。
+on:
+  schedule:
+    - cron: "15 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "忽略新鲜度闸门，强制立即抓取"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write      # 结束时要派发 fetch-status
+
+concurrency:
+  group: unicom-build
+  # 禁止 cancel-in-progress：本轮会写累积池缓存，被掐断会留下残缺池
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 新鲜度闸门（数据未过期不重复抓取）
+        id: gate
+        run: |
+          U=$(curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/lt/data/latest.json" 2>/dev/null \
+              | python3 -c "import json,sys;print(json.load(sys.stdin).get('updated',''))" 2>/dev/null || true)
+          AGE=99999
+          if [ -n "$U" ]; then AGE=$(( $(date -u +%s) - $(date -u -d "$U" +%s) )) || AGE=99999; fi
+          echo "线上联通数据距今 $((AGE/60)) 分钟"
+          if [ "$AGE" -lt 6000 ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+            echo "数据仍新鲜（<100 分钟），本轮跳过"
+          fi
+
+      # 累积池 _pool.json 约 68MB，是跨轮对比的基线：压缩后放 Actions 缓存，
+      # 不再每轮入库。缓存不可用时只丢一轮变化检测，不影响数据更新。
+      - name: 还原联通累积池
+        if: steps.gate.outputs.skip != '1' || github.event.inputs.force == 'true'
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: lt/_pool.json.gz
+          key: unicom-poolgz-${{ github.run_id }}
+          restore-keys: |
+            unicom-poolgz-
+
+      - name: 解压累积池
+        if: steps.gate.outputs.skip != '1' || github.event.inputs.force == 'true'
+        continue-on-error: true
+        run: |
+          SRC=""
+          if [ -f lt/_pool.json.gz ]; then SRC="lt/_pool.json.gz"; fi
+          # 兼容改名前的缓存（旧路径 unicom/_pool.json.gz）
+          if [ -z "$SRC" ] && [ -f unicom/_pool.json.gz ]; then SRC="unicom/_pool.json.gz"; fi
+          if [ -n "$SRC" ]; then
+            mkdir -p lt/data
+            gunzip -cf "$SRC" > lt/data/_pool.json
+            echo "已还原累积池（$SRC）$(du -h lt/data/_pool.json | cut -f1)"
+          else
+            echo "无缓存池，管线会用仓库现有板块数据重建基线"
+          fi
+
+      - name: 抓取联通资费（全国 + 31 省）
+        if: steps.gate.outputs.skip != '1' || github.event.inputs.force == 'true'
+        env:
+          # 85 分钟整轮硬预算：低于 workflow 110 分钟 timeout，避免被平台掐断。
+          # 到点后未完成板块保留旧数据，已完成板块照常提交。
+          UNICOM_TOTAL_BUDGET: "5100"
+        run: |
+          set -e
+          cd "$GITHUB_WORKSPACE/pipelines"
+          # 累积池 _pool.json 在 prev-dir 里，必须与 out-dir 同目录
+          # 不再接 tail：tail 会缓冲输出，卡住时看不到任何进度。
+          python3 -u unicom_pipeline.py --prev-dir ../lt/data --out-dir ../lt/data 2>&1
+          python3 -c "import json;d=json.load(open('../lt/data/latest.json',encoding='utf-8'));print('[联通] updated =',d.get('updated'),'| 板块 =',len(d.get('sections',[])))"
+
+      - name: 体量闸门（防池残缺导致数据缩水）
+        if: steps.gate.outputs.skip != '1' || github.event.inputs.force == 'true'
+        run: |
+          set -e
+          OLDQ=$(git show HEAD:lt/data/latest.json 2>/dev/null | python3 -c "import json,sys;print(json.load(sys.stdin).get('quanguo_total',0))" || echo 0)
+          NEWQ=$(python3 -c "import json;print(json.load(open('lt/data/latest.json',encoding='utf-8')).get('quanguo_total',0))")
+          OLDP=$(git show HEAD:lt/data/latest.json 2>/dev/null | python3 -c "import json,sys;print(json.load(sys.stdin).get('prov_total',0))" || echo 0)
+          NEWP=$(python3 -c "import json;print(json.load(open('lt/data/latest.json',encoding='utf-8')).get('prov_total',0))")
+          echo "上轮全网 $OLDQ 条 → 本轮 $NEWQ 条；上轮省份 $OLDP 条 → 本轮 $NEWP 条"
+          if [ "$OLDQ" -gt 0 ] && [ "$NEWQ" -lt $(( OLDQ * 6 / 10 )) ]; then
+            echo "::error::本轮全网条数较上轮缩水超过 40%，疑似累积池残缺，放弃提交并保留线上数据"
+            exit 1
+          fi
+          if [ "$OLDP" -gt 0 ] && [ "$NEWP" -lt $(( OLDP * 85 / 100 )) ]; then
+            echo "::error::本轮省份条数较上轮缩水超过 15%，疑似分页截断，放弃提交并保留线上数据"
+            exit 1
+          fi
+
+      - name: 保存联通累积池
+        # 只在本轮成功时保存：此前是 always()，被取消的轮次也会把「抓到一半」的
+        # 池写进缓存，下一轮 restore 到残缺池 → 误判首次基线，线上 3851 条被砍到 613 条。
+        if: success() && (steps.gate.outputs.skip != '1' || github.event.inputs.force == 'true')
+        continue-on-error: true
+        run: |
+          if [ -f lt/data/_pool.json ]; then
+            gzip -9cf lt/data/_pool.json > lt/_pool.json.gz
+            echo "池已压缩 $(du -h lt/_pool.json.gz | cut -f1)"
+          fi
+      - name: 写入缓存
+        if: success() && (steps.gate.outputs.skip != '1' || github.event.inputs.force == 'true')
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: lt/_pool.json.gz
+          key: unicom-poolgz-${{ github.run_id }}
+
+      - name: 提交
+        if: success() && (steps.gate.outputs.skip != '1' || github.event.inputs.force == 'true')
+        run: |
+          set -e
+          cd "$GITHUB_WORKSPACE"
+          # 数据一旦提交而更新包生成失败，客户端会永远停在旧映射；
+          # 这里不再吞掉失败，宁可整轮失败，也不发布“页面顶部新、省份映射旧”的半成品。
+          python3 scripts/build_update_pack.py --site unicom --dir lt/data
+          rm -rf /tmp/art && mkdir -p /tmp/art
+          cp -a lt/data /tmp/art/data || { echo "::error::产物缺失"; exit 1; }
+          # 池文件已由缓存接管，不再入库
+          rm -f /tmp/art/data/_pool.json
+          git config user.name "tariff-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            rm -rf lt/data
+            cp -a /tmp/art/data lt/data || { echo "::error::data 复制失败"; exit 1; }
+            git add -A lt/data
+            git add -f lt/data/updates 2>/dev/null || true
+            BAD="$(git diff --cached --name-only | grep -vE '^lt/data/' || true)"
+            if [ -n "$BAD" ]; then echo "::error::检测到非数据文件被暂存，已中止"; echo "$BAD"; exit 1; fi
+            if git diff --cached --quiet; then echo "无变化"; exit 0; fi
+            git commit -q -m "unicom fetch $(date -u +%FT%TZ)"
+            if git push origin main; then echo "已推送"; exit 0; fi
+            echo "[warn] push 失败，重新对齐后重试 ($i/5)"
+            sleep 8
+          done
+          echo "::error::连续 5 次 push 均失败"
+          exit 1
+
+      - name: 触发抓取状态汇总
+        # workflow_run 会被 GitHub 抑制（心跳用 GITHUB_TOKEN 派发的运行不产生该事件），
+        # 因此显式再调一次 fetch-status，保证「抓取状态」随每轮抓取更新。
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "Content-Type: application/json" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/fetch-status.yml/dispatches" \
+            -d '{"ref":"main"}'
+          echo "已触发 Fetch Status"

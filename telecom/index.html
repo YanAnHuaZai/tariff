@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url=../dx/">
+<title>页面已迁移</title></head>
+<body style="font:14px/1.6 system-ui;padding:32px">该站点地址已变更为 <a href="../dx/">../dx/</a>，正在跳转…</body>
+<script>
+(function(){
+  var target = "../dx/";
+  function go(){ location.replace(target + location.search + location.hash); }
+  try{
+    var jobs = [];
+    if(navigator.serviceWorker && navigator.serviceWorker.getRegistrations){
+      jobs.push(navigator.serviceWorker.getRegistrations().then(function(rs){
+        rs.forEach(function(r){ try{ if(location.pathname.indexOf(r.scope) === 0) r.unregister(); }catch(e){} });
+      }).catch(function(){}));
+    }
+    if(window.caches && caches.keys){
+      jobs.push(caches.keys().then(function(ks){
+        ks.forEach(function(k){ if(k.indexOf("tariff-telecom-cache-") === 0) caches.delete(k); });
+      }).catch(function(){}));
+    }
+    Promise.all(jobs).then(go).catch(go);
+    setTimeout(go, 800);
+  }catch(e){ go(); }
+})();
+</script>
+</html>

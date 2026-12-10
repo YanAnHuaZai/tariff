@@ -1,0 +1,171 @@
+name: Fetch Status
+
+# 四站抓取状态汇总（主站「抓取状态」弹窗的数据源）
+# ------------------------------------------------------------------
+# 触发：四个抓取工作流跑完后各触发一次（workflow_run），不依赖 schedule。
+# 本仓库的 schedule 实测延迟 0~9 小时，用事件触发才能跟住抓取节拍。
+#
+# 数据：各站 <site>/data/latest.json 的 updated（UTC 抓取时间）
+#       + <site>/data/history.json 的末条（只记录有变化的轮次）
+#       末条 ts 与抓取时间相距 < 1 小时即判定「本轮有变化」，否则「无变化」。
+#       移动主站 history 的 ts 是北京时间（build_site.py 按 +8 生成），
+#       联通/电信/广电是 runner 的 UTC，转换规则与页面 cuTs() 保持一致。
+#
+# 产物：data/fetch_status.json（很小，随抓取节拍更新，内容不变则不提交）
+# ------------------------------------------------------------------
+
+on:
+  workflow_run:
+    workflows:
+      - "Mobile Fetch & Build"
+      - "GB Fetch & Build"
+      - "Telecom Fetch & Build"
+      - "Unicom Fetch & Build"
+    types: [completed]
+  # 兜底：workflow_run 在 GITHUB_TOKEN 派发的运行上会被抑制，
+  # 构建工作流结束时会显式 dispatch 本工作流；这里再加一层定时兜底。
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-status
+  cancel-in-progress: true
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 汇总四站状态并提交
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          python3 - <<'PY'
+          import base64
+          import datetime
+          import json
+          import os
+          import urllib.request
+
+          REPO = os.environ["GITHUB_REPOSITORY"]
+          TOKEN = os.environ["GH_TOKEN"]
+          API = f"https://api.github.com/repos/{REPO}/contents/"
+
+          SITES = [
+              ("mobile", "中国移动", ""),
+              ("unicom", "中国联通", "lt/"),
+              ("telecom", "中国电信", "dx/"),
+              ("gb", "中国广电", "gd/"),
+          ]
+
+          def github(path, accept, method="GET", body=None):
+              req = urllib.request.Request(
+                  API + path + ("?ref=main" if method == "GET" else ""),
+                  data=body,
+                  method=method,
+                  headers={
+                      "Authorization": "Bearer " + TOKEN,
+                      "Accept": accept,
+                      "Content-Type": "application/json",
+                      "User-Agent": "fetch-status",
+                  },
+              )
+              with urllib.request.urlopen(req, timeout=120) as r:
+                  return r.read()
+
+          def get_json_file(path):
+              d = json.loads(github(path, "application/vnd.github+json"))
+              return json.loads(base64.b64decode(d["content"]).decode("utf-8")), d["sha"]
+
+          def get_raw_json(path):
+              return json.loads(github(path, "application/vnd.github.raw").decode("utf-8"))
+
+          def epoch(text, offset_hours):
+              text = (text or "").strip()
+              for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M:%SZ",
+                          "%Y-%m-%d %H:%M", "%Y-%m-%dT%H:%M:%S"):
+                  try:
+                      dt = datetime.datetime.strptime(text, fmt)
+                  except ValueError:
+                      continue
+                  return dt.replace(tzinfo=datetime.timezone.utc).timestamp() - offset_hours * 3600
+              return None
+
+          sites = []
+          for key, name, prefix in SITES:
+              try:
+                  latest = get_raw_json(prefix + "data/latest.json")
+                  hist = get_raw_json(prefix + "data/history.json")
+              except Exception as exc:  # noqa: BLE001 读取失败时不阻断其它站点
+                  print(f"[warn] {key}: 读取失败 {exc}")
+                  sites.append({"key": key, "name": name, "fetch": "", "changed": False,
+                                "add": 0, "del": 0, "mod": 0, "rst": 0, "samples": []})
+                  continue
+
+              prov_name = {}
+              for sec in (latest.get("sections") or []):
+                  if sec.get("section") and sec.get("name"):
+                      prov_name[sec["section"]] = sec["name"]
+
+              fetch = latest.get("updated") or ""
+              # 移动主站 history 的 ts 是北京时间，三家子站是 UTC
+              tz = 8 if key == "mobile" else 0
+              entry = hist[-1] if isinstance(hist, list) and hist else None
+
+              add = dele = mod = rst = 0
+              samples = []
+              changed = False
+              if entry and entry.get("ts"):
+                  fetch_ts = epoch(fetch, 0)
+                  change_ts = epoch(entry["ts"], tz)
+                  changed = (fetch_ts is not None and change_ts is not None
+                             and fetch_ts - change_ts <= 3600)
+                  for prov, val in entry.items():
+                      if prov == "ts" or not isinstance(val, dict):
+                          continue
+                      add += val.get("added", 0) or 0
+                      dele += val.get("removed", 0) or 0
+                      mod += val.get("modified", 0) or 0
+                      rst += val.get("restored", 0) or 0
+                      for kind in ("added_names", "removed_names", "modified_names"):
+                          for item in (val.get(kind) or [])[:1]:
+                              if len(samples) < 3:
+                                  samples.append(f"{prov_name.get(prov, prov)}：{item}")
+
+              sites.append({
+                  "key": key, "name": name,
+                  "fetch": fetch,
+                  "changed": changed,
+                  "add": add, "del": dele, "mod": mod, "rst": rst,
+                  "samples": samples[:3],
+              })
+
+          payload = json.dumps({"sites": sites}, ensure_ascii=False, indent=1)
+          print(payload)
+
+          path = "data/fetch_status.json"
+          try:
+              old, sha = get_json_file(path)
+              same = json.dumps(old, ensure_ascii=False, indent=1) == payload
+          except Exception:
+              sha, same = None, False
+          if same:
+              print("状态未变化，跳过提交")
+              raise SystemExit(0)
+
+          body = {
+              "message": "chore(status): 更新四站抓取状态",
+              "content": base64.b64encode(payload.encode("utf-8")).decode(),
+              "branch": "main",
+          }
+          if sha:
+              body["sha"] = sha
+          github(path, "application/vnd.github+json", "PUT",
+                 json.dumps(body).encode("utf-8"))
+          print("已提交 data/fetch_status.json")
+          PY

@@ -1,0 +1,196 @@
+name: Build Watchdog
+# 无人值守自愈：不依赖人工点按钮，尽量把常见停更原因自动修掉。
+#   1. 定时任务被 GitHub 停用（长期无活动）→ 自动 enable；
+#   2. 构建/抓取卡死 → 取消超过 2 小时的僵尸运行；
+#   3. 数据过期但无运行 → 先重跑最近失败轮次，超过次数再新派发；
+#   4. 子站数据过期 → 只补对应子站，不拉全国；
+#   5. Pages 版本文件不可用 → 自动重建 Pages。
+# 本工作流不加入 tariff-build 并发组，组被占死时仍能运行。
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+  pages: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: 恢复被停用的定时任务
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          for wf in mobile-build.yml dingtalk-summary.yml mobile-heartbeat.yml \
+                    ops-heartbeat.yml unicom-build.yml telecom-build.yml gb-build.yml \
+                    fetch-status.yml announce-sync.yml; do
+            info=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}" 2>/dev/null) || {
+              echo "[$wf] 读取失败，跳过"
+              continue
+            }
+            state=$(printf '%s' "$info" | jq -r '.state // "unknown"')
+            if [ "$state" != "active" ]; then
+              echo "[$wf] 状态 $state，尝试自动启用"
+              gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}/enable" \
+                >/dev/null 2>&1 || echo "::warning::[$wf] 自动启用失败"
+            else
+              echo "[$wf] active"
+            fi
+          done
+
+      - name: 取消卡死的构建运行
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          CUTOFF=$(date -u -d '2 hours ago' +%s)
+          echo "截止时间: $(date -u -d @$CUTOFF +%FT%TZ) 之前启动的运行将被取消"
+          for wf in mobile-build.yml dingtalk-summary.yml unicom-build.yml telecom-build.yml gb-build.yml mobile-heartbeat.yml ops-heartbeat.yml; do
+            gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}/runs?per_page=20" 2>/dev/null \
+              | jq -r --argjson cutoff "$CUTOFF" \
+                '.workflow_runs[]
+                 | select(.status == "in_progress" or .status == "queued" or .status == "waiting")
+                 | select((.created_at | sub("\\.\\d+Z$"; "Z") | fromdateiso8601) < $cutoff)
+                 | .id' \
+              | while read -r RUN_ID; do
+                  [ -n "$RUN_ID" ] || continue
+                  echo "取消卡死运行: $RUN_ID ($wf)"
+                  gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}/cancel" || true
+                done
+          done
+          echo "检查完成"
+
+      - name: 数据过期时自动补触发抓取
+        # 先重跑最近一次失败轮次（最多 2 次），仍失败或没有可重跑轮次时再新派发。
+        # 这样源站瞬时抽风可以自愈，代码级故障也不会无限重跑同一轮。
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          BODY=""
+          for i in 1 2 3; do
+            BODY=$(curl -fsSL --max-time 20 \
+              "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/data/latest.json?x=$(date -u +%s)" \
+              2>/dev/null) && break
+            sleep 2
+          done
+          UPDATED=$(printf '%s' "$BODY" | jq -r '.updated // empty' 2>/dev/null)
+          AGE=999999
+          if [ -n "$UPDATED" ]; then
+            TS=$(date -u -d "$UPDATED" +%s 2>/dev/null) || TS=""
+            [ -n "$TS" ] && AGE=$(( $(date -u +%s) - TS ))
+          fi
+          echo "线上数据 updated=${UPDATED:-<不可读>}，距今 $((AGE/60)) 分钟"
+          if [ "$AGE" -lt 7800 ]; then
+            echo "数据新鲜，无需补抓"
+            exit 0
+          fi
+          ACTIVE=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/mobile-build.yml/runs?per_page=5" 2>/dev/null \
+            | jq '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting")] | length' 2>/dev/null || echo 0)
+          if [ "${ACTIVE:-0}" != "0" ]; then
+            echo "已有 ${ACTIVE} 个抓取运行在进行/排队，不重复触发"
+            exit 0
+          fi
+          LAST=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/mobile-build.yml/runs?per_page=1" 2>/dev/null \
+            | jq -r '.workflow_runs[0] // empty | [.id, (.conclusion // ""), (.run_attempt // 0), (.head_sha // "")] | @tsv' 2>/dev/null)
+          LAST_ID=$(printf '%s' "$LAST" | cut -f1)
+          LAST_CONC=$(printf '%s' "$LAST" | cut -f2)
+          LAST_ATT=$(printf '%s' "$LAST" | cut -f3)
+          LAST_SHA=$(printf '%s' "$LAST" | cut -f4)
+          RETRIED=0
+          if [ -n "$LAST_ID" ] && [ "$LAST_CONC" = "failure" ] && [ "${LAST_ATT:-0}" -lt 3 ]; then
+            # 失败轮次可能停在旧提交上（刚修复的代码尚未进入该轮）。先比对当前
+            # main HEAD：旧提交直接重新派发，避免反复重跑同一份坏代码。
+            if [ -n "$LAST_SHA" ] && [ "$LAST_SHA" != "${GITHUB_SHA:-}" ]; then
+              echo "::warning::失败轮次 $LAST_ID 停在旧提交 ${LAST_SHA:0:8}，改为在当前 ${GITHUB_SHA:0:8} 重新派发"
+            else
+              echo "::warning::数据已过期 $((AGE/3600)) 小时，重跑失败轮次 $LAST_ID（第 ${LAST_ATT:-0} 次）"
+              if gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/${LAST_ID}/rerun"; then
+                RETRIED=1
+              else
+                echo "::warning::重跑失败，改为新派发"
+              fi
+            fi
+          fi
+          if [ "$RETRIED" = "1" ]; then
+            exit 0
+          fi
+          echo "::warning::数据已过期 $((AGE/3600)) 小时，自动补触发 mobile-build"
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/mobile-build.yml/dispatches" \
+            -f ref=main || echo "::warning::mobile-build 派发失败"
+          echo "已触发"
+
+      - name: 三家运营商数据过期时补触发
+        # 与移动同理：三家已跟随主站节拍，这里只在主站派发链断掉时兜底。
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          check() {
+            local wf=$1 dir=$2 th=$3 body u ts age active
+            body=""
+            for i in 1 2 3; do
+              body=$(curl -fsSL --max-time 20 \
+                "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/${dir}/data/latest.json?x=$(date -u +%s)" \
+                2>/dev/null) && break
+              sleep 2
+            done
+            u=$(printf '%s' "$body" | jq -r '.updated // empty' 2>/dev/null)
+            age=999999
+            if [ -n "$u" ]; then
+              ts=$(date -u -d "$u" +%s 2>/dev/null) || ts=""
+              [ -n "$ts" ] && age=$(( $(date -u +%s) - ts ))
+            fi
+            echo "[${dir}] 数据距今 $((age/60)) 分钟"
+            [ "$age" -lt "$th" ] && return 0
+            active=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}.yml/runs?per_page=5" 2>/dev/null \
+              | jq '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting")] | length' 2>/dev/null || echo 0)
+            if [ "${active:-0}" != "0" ]; then
+              echo "[${dir}] 有 ${active} 个运行在进行/排队，不重复触发"
+              return 0
+            fi
+            echo "::warning::[${dir}] 数据已过期 $((age/3600)) 小时，自动补触发 ${wf}"
+            gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}.yml/dispatches" \
+              -f ref=main || echo "::warning::[${dir}] 触发失败"
+          }
+          check telecom-build dx 6900
+          check gb-build gd 6900
+          check unicom-build lt 6900
+          echo "三家检查完成"
+
+      - name: 运维心跳保活
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          ACTIVE=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/ops-heartbeat.yml/runs?per_page=5" 2>/dev/null \
+            | jq '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting")] | length' 2>/dev/null || echo 0)
+          if [ "${ACTIVE:-0}" = "0" ]; then
+            echo "运维心跳不在运行，补发一个"
+            gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/ops-heartbeat.yml/dispatches" -f ref=main \
+              || echo "::warning::补发失败"
+          else
+            echo "运维心跳在运行（${ACTIVE}）"
+          fi
+
+      - name: Pages 版本文件自愈
+        # 数据已更新但 Pages 部署失败时，version.json 会 404 或不是合法 JSON。
+        # 这里只重建 Pages，不改数据、不触发抓取。
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          HTTP=$(curl -sS -o /tmp/tariff-version.json -w '%{http_code}' --max-time 20 \
+            "https://rdtscx.github.io/tariff/version.json?x=$(date -u +%s)" 2>/dev/null || echo 000)
+          if [ "$HTTP" = "200" ] && jq -e '.ver and .html' /tmp/tariff-version.json >/dev/null 2>&1; then
+            echo "Pages version.json 正常"
+            exit 0
+          fi
+          echo "::warning::Pages version.json 异常（HTTP ${HTTP}），尝试重建 Pages"
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null 2>&1 \
+            || echo "::warning::Pages 重建请求失败（可能缺少 pages:write 或 Pages 未启用）"
