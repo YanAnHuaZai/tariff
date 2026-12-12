@@ -3,21 +3,21 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-11 22:24:05",
-   "changed": false,
+   "fetch": "2026-12-12 00:34:43",
+   "changed": true,
    "add": 0,
-   "del": 6,
+   "del": 1,
    "mod": 0,
    "rst": 0,
    "samples": [
-    "上海：超级SIM守护宝个人防诈版"
+    "山东：全省129元任我用套餐每月折扣80元，12个月"
    ]
   },
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-11 22:28:39",
-   "changed": true,
+   "fetch": "2026-12-12 00:35:21",
+   "changed": false,
    "add": 6,
    "del": 0,
    "mod": 0,
@@ -29,7 +29,7 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-11 22:07:35",
+   "fetch": "2026-12-12 00:24:48",
    "changed": false,
    "add": 0,
    "del": 7,
@@ -44,7 +44,7 @@
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-11 21:42:10",
+   "fetch": "2026-12-12 00:16:13",
    "changed": false,
    "add": 7,
    "del": 0,
