@@ -3,21 +3,19 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-12 02:46:53",
-   "changed": false,
+   "fetch": "2026-12-12 05:46:44",
+   "changed": true,
    "add": 0,
-   "del": 1,
+   "del": 0,
    "mod": 0,
-   "rst": 0,
-   "samples": [
-    "山东：全省129元任我用套餐每月折扣80元，12个月"
-   ]
+   "rst": 1,
+   "samples": []
   },
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-12 02:46:21",
-   "changed": true,
+   "fetch": "2026-12-12 04:55:33",
+   "changed": false,
    "add": 16,
    "del": 16,
    "mod": 0,
