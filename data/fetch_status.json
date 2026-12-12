@@ -3,7 +3,7 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-12 02:46:53",
+   "fetch": "2026-12-12 05:00:56",
    "changed": false,
    "add": 0,
    "del": 1,
@@ -16,8 +16,8 @@
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-12 02:46:21",
-   "changed": true,
+   "fetch": "2026-12-12 04:55:33",
+   "changed": false,
    "add": 16,
    "del": 16,
    "mod": 0,
@@ -30,22 +30,20 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-12 02:35:36",
-   "changed": false,
-   "add": 0,
-   "del": 7,
+   "fetch": "2026-12-12 04:48:54",
+   "changed": true,
+   "add": 1,
+   "del": 0,
    "mod": 0,
    "rst": 0,
    "samples": [
-    "河南：全光FTTR速率包-1000M",
-    "广西：AI产品体验",
-    "贵州：天翼云盘-黄金会员"
+    "青海：电信无忧卡201905"
    ]
   },
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-12 02:26:41",
+   "fetch": "2026-12-12 04:39:17",
    "changed": false,
    "add": 7,
    "del": 0,
