@@ -3,20 +3,18 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-13 09:51:28",
-   "changed": false,
-   "add": 1,
+   "fetch": "2026-12-13 12:38:40",
+   "changed": true,
+   "add": 0,
    "del": 0,
    "mod": 0,
-   "rst": 0,
-   "samples": [
-    "山东：云电脑499元预存优惠-36个月"
-   ]
+   "rst": 1,
+   "samples": []
   },
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-13 09:44:25",
+   "fetch": "2026-12-13 12:29:26",
    "changed": false,
    "add": 10,
    "del": 10,
@@ -31,7 +29,7 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-13 09:36:27",
+   "fetch": "2026-12-13 12:24:09",
    "changed": false,
    "add": 0,
    "del": 6,
@@ -46,7 +44,7 @@
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-13 09:26:38",
+   "fetch": "2026-12-13 12:14:00",
    "changed": false,
    "add": 7,
    "del": 0,
