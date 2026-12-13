@@ -3,13 +3,15 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-12 21:47:21",
-   "changed": false,
+   "fetch": "2026-12-13 00:37:32",
+   "changed": true,
    "add": 0,
-   "del": 0,
+   "del": 10,
    "mod": 0,
-   "rst": 1,
-   "samples": []
+   "rst": 0,
+   "samples": [
+    "广西：5元宠物看护包活动-12个月"
+   ]
   },
   {
    "key": "unicom",
