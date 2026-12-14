@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-14 17:04",
+ "updated": "2026-12-14 19:34",
  "count": 176,
  "items": [
+  {
+   "id": "56455",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "中国移动呼伦贝尔分公司2026年委托加盟店项目（第二期）谈判结果公示",
+   "date": "2026-12-14",
+   "summary": "中国移动呼伦贝尔分公司2026年委托加盟店项目（第二期），于2026年12月4日进行竞争性谈判，现将中选候选人公示如下： 序号 归属 房屋名称 中选候选人 1 ",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56455.html",
+   "status": "on"
+  },
+  {
+   "id": "56454",
+   "prov": "tianjin",
+   "prov_name": "天津",
+   "title": "天津移动关于开展2G网络升级服务的公告",
+   "date": "2026-12-14",
+   "summary": "尊敬的客户： 您好！ 感谢您长期以来对天津移动的信任与支持！为落实工业和信息化部关于加快2G、3G网络退网升级的工作部署，目前天津移动已实现4G、5G高速网络广",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56454.html",
+   "status": "on"
+  },
   {
    "id": "56452",
    "prov": "jiangsu",
@@ -290,16 +310,6 @@
    "date": "2026-12-09",
    "summary": "尊敬的中国移动客户： 为了给您提供更加优质的AI豆服务，中国移动计划于2026年12月15日23:00至12月16日07:00对AI豆相关系统进行升级。升级期间",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56400.html",
-   "status": "on"
-  },
-  {
-   "id": "56381",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "中国移动包头分公司2026年部分自有房屋引商招募公告",
-   "date": "2026-12-09",
-   "summary": "本项目由中国移动通信集团内蒙古有限公司包头分公司组织实施。包头分公司现启动昆区等5处自有房屋引商项目招募工作，自治区范围内符合资格要求的意向合作商均可报名参与竞",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56381.html",
    "status": "on"
   },
   {
@@ -910,16 +920,6 @@
    "date": "2026-11-18",
    "summary": "尊敬的客户： 为更好地保护您的个人信息安全，根据国家相关法律法规的要求，本公司已设立个人信息保护负责人，负责监督和管理本公司个人信息保护相关工作。如您对本公司个",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56193.html",
-   "status": "on"
-  },
-  {
-   "id": "56192",
-   "prov": "tianjin",
-   "prov_name": "天津",
-   "title": "关于算力豆产品向MobileAI产品迁移的公告",
-   "date": "2026-11-17",
-   "summary": "尊敬的客户： 为给您提供更优质的Token服务，中国移动计划自2026年11月13日起有序关停算力豆产品，2026年12月13日完成全部存量用户向全新Mobil",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56192.html",
    "status": "on"
   },
   {
@@ -1775,10 +1775,10 @@
   {
    "section": "tianjin",
    "name": "天津",
-   "count": 49,
-   "active": 49,
+   "count": 50,
+   "active": 50,
    "removed": 0,
-   "updated": "2026-12-10 23:07"
+   "updated": "2026-12-14 19:34"
   },
   {
    "section": "hebei",
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 102,
-   "active": 102,
+   "count": 103,
+   "active": 103,
    "removed": 0,
-   "updated": "2026-12-14 12:41"
+   "updated": "2026-12-14 19:34"
   },
   {
    "section": "liaoning",
