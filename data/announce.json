@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-14 14:59",
+ "updated": "2026-12-14 17:04",
  "count": 176,
  "items": [
+  {
+   "id": "56452",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于2027年一季度任我选产品多订多折活动的公告",
+   "date": "2026-12-14",
+   "summary": "尊敬的客户： 为回馈广大客户长期以来的支持与信赖，自2027年1月1日至2027年3月31日面向新增订购及续订任我选会员15元优享版、任我选会员20元产品的客户",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56452.html",
+   "status": "on"
+  },
+  {
+   "id": "56451",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "湖南移动关于个人手机号码补卡规则说明",
+   "date": "2026-12-14",
+   "summary": "尊敬的客户： 为便于业务办理，现将我公司个人手机号码补卡规则说明如下： 一、业务介绍 SIM卡补卡是指原SIM卡丢失或损坏等原因申请补办SIM卡，并继承原号码相",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56451.html",
+   "status": "on"
+  },
+  {
+   "id": "56449",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "湖北移动系统升级公告",
+   "date": "2026-12-14",
+   "summary": "尊敬的中国移动湖北公司客户： 为向客户提供更优质的服务，湖北移动将于2026年12月15日22：30至12月16日07：30进行网络系统升级工作。在此期间，将影",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56449.html",
+   "status": "on"
+  },
+  {
+   "id": "56448",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "湖北移动黄冈分公司中国移动5G网络七期湖北无线网基站设备安装一阶段工程_黄冈分公司基站电磁环境检测结果公开",
+   "date": "2026-12-14",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56448.html",
+   "status": "on"
+  },
+  {
+   "id": "56447",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "湖北移动黄冈分公司中国移动5G网络七期湖北无线网基站设备安装二阶段工程_黄冈分公司基站电磁环境检测结果公开",
+   "date": "2026-12-14",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56447.html",
+   "status": "on"
+  },
+  {
+   "id": "56446",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "湖北移动黄冈分公司2025年中国移动5G网络湖北700MHz无线网基站设备安装一阶段工程_黄冈分公司基站电磁环境检测结果公开",
+   "date": "2026-12-14",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56446.html",
+   "status": "on"
+  },
+  {
+   "id": "56445",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "湖北移动黄冈分公司2025年中国移动5G网络湖北700MHz无线网基站设备安装二阶段工程_黄冈分公司基站电磁环境检测结果公开",
+   "date": "2026-12-14",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56445.html",
+   "status": "on"
+  },
+  {
+   "id": "56443",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "湖北移动黄冈分公司2025年湖北无线网网络优化第一批工程基站电磁环境检测结果公开",
+   "date": "2026-12-14",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56443.html",
+   "status": "on"
+  },
   {
    "id": "56439",
    "prov": "shanghai",
@@ -153,66 +233,6 @@
    "status": "on"
   },
   {
-   "id": "56420",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "中国移动5G网络七期湖北无线网基站设备安装二阶段工程_襄阳分公司基站电磁环境检测结果公开",
-   "date": "2026-12-10",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56420.html",
-   "status": "on"
-  },
-  {
-   "id": "56419",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "中国移动5G网络七期湖北无线网基站设备安装一阶段工程_襄阳分公司基站电磁环境检测结果公开",
-   "date": "2026-12-10",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56419.html",
-   "status": "on"
-  },
-  {
-   "id": "56418",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "2025年中国移动5G网络湖北700MHz无线网基站设备安装二阶段工程_襄阳分公司基站电磁环境检测结果公开",
-   "date": "2026-12-10",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56418.html",
-   "status": "on"
-  },
-  {
-   "id": "56417",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "2025年中国移动5G网络湖北700MHz无线网基站设备安装一阶段工程_襄阳分公司基站电磁环境检测结果公开",
-   "date": "2026-12-10",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56417.html",
-   "status": "on"
-  },
-  {
-   "id": "56416",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "2025年湖北无线网高铁专网5G基站设备二阶段工程_襄阳分公司基站电磁环境检测结果公开",
-   "date": "2026-12-10",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56416.html",
-   "status": "on"
-  },
-  {
-   "id": "56415",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "2025年湖北无线网高铁专网5G基站设备一阶段工程_襄阳分公司基站电磁环境检测结果公开",
-   "date": "2026-12-10",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56415.html",
-   "status": "on"
-  },
-  {
    "id": "56405",
    "prov": "shanghai",
    "prov_name": "上海",
@@ -280,16 +300,6 @@
    "date": "2026-12-09",
    "summary": "本项目由中国移动通信集团内蒙古有限公司包头分公司组织实施。包头分公司现启动昆区等5处自有房屋引商项目招募工作，自治区范围内符合资格要求的意向合作商均可报名参与竞",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56381.html",
-   "status": "on"
-  },
-  {
-   "id": "56398",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "流量月包（2022版）-10元1GB等29款业务停售公告",
-   "date": "2026-12-08",
-   "summary": "尊敬的客户： 为进一步简化资费结构，为您提供更优质的服务，我公司将从2026年12月20日起，停止销售 流量月包（2022版）-10元1GB等29款业务。详情请",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56398.html",
    "status": "on"
   },
   {
@@ -390,16 +400,6 @@
    "date": "2026-12-04",
    "summary": "尊敬的客户： 为了给您提供更好的服务，我公司定于以下时间进行系统升级，在此期间业务影响如下。 一、2026年12月8日23：00-12月9日5：00，在此期间影",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56354.html",
-   "status": "on"
-  },
-  {
-   "id": "56353",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "湖南移动三阶段HDICT产品社采入围结果 公示",
-   "date": "2026-12-04",
-   "summary": "根据2026年11月4日湖南移动发布的“中国移动通信集团终端有限公司2026年三阶段HDICT社采引入的公告”的安排及评审情况，现将湖南移动2026年三阶段HD",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56353.html",
    "status": "on"
   },
   {
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4356,
-   "active": 4356,
+   "count": 4357,
+   "active": 4357,
    "removed": 0,
-   "updated": "2026-12-11 19:13"
+   "updated": "2026-12-14 17:04"
   },
   {
    "section": "zhejiang",
@@ -1863,10 +1863,10 @@
   {
    "section": "fujian",
    "name": "福建",
-   "count": 70,
-   "active": 70,
+   "count": 71,
+   "active": 71,
    "removed": 0,
-   "updated": "2026-12-04 01:32"
+   "updated": "2026-12-14 17:04"
   },
   {
    "section": "jiangxi",
@@ -1895,18 +1895,18 @@
   {
    "section": "hubei",
    "name": "湖北",
-   "count": 1361,
-   "active": 1361,
+   "count": 1370,
+   "active": 1370,
    "removed": 0,
-   "updated": "2026-12-10 13:18"
+   "updated": "2026-12-14 17:04"
   },
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 79,
-   "active": 79,
+   "count": 80,
+   "active": 80,
    "removed": 0,
-   "updated": "2026-12-11 19:13"
+   "updated": "2026-12-14 17:04"
   },
   {
    "section": "guangdong",
