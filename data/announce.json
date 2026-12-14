@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-14 07:18",
+ "updated": "2026-12-14 09:25",
  "count": 176,
  "items": [
+  {
+   "id": "56437",
+   "prov": "heilongjiang",
+   "prov_name": "黑龙江",
+   "title": "关于黑龙江移动系统升级优化的公告（2026-12）",
+   "date": "2026-12-14",
+   "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月16日、18日、22日、24日每日0点至5点进行设备升级，期间将影响全省部分固网IMS",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56437.html",
+   "status": "on"
+  },
   {
    "id": "56435",
    "prov": "guangxi",
@@ -450,16 +460,6 @@
    "date": "2026-12-03",
    "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月7日23:00至12月8日07:00进行系统升级，包括但不限于中国移动APP承载的业务",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56345.html",
-   "status": "on"
-  },
-  {
-   "id": "56344",
-   "prov": "heilongjiang",
-   "prov_name": "黑龙江",
-   "title": "关于黑龙江移动系统升级优化的公告（2026-12）",
-   "date": "2026-12-03",
-   "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月8日23:00时至2026年12月9日7:00时进行系统升级，期间将暂停（影响或部分影",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56344.html",
    "status": "on"
   },
   {
@@ -1823,10 +1823,10 @@
   {
    "section": "heilongjiang",
    "name": "黑龙江",
-   "count": 123,
-   "active": 123,
+   "count": 124,
+   "active": 124,
    "removed": 0,
-   "updated": "2026-12-10 11:06"
+   "updated": "2026-12-14 09:25"
   },
   {
    "section": "shanghai",
