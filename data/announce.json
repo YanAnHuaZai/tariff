@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-14 09:59",
+ "updated": "2026-12-14 12:41",
  "count": 176,
  "items": [
+  {
+   "id": "56438",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "乌兰察布分公司部分自营厅引商入柜及自有产权房屋（第二批）二次招商",
+   "date": "2026-12-14",
+   "summary": "乌兰察布分公司部分自营厅引商入柜及自有产权房屋（第二批）二次招商于2026年12月14日8：30点至2026年12月17日8：30开始报名，于2026年12月2",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56438.html",
+   "status": "on"
+  },
   {
    "id": "56437",
    "prov": "heilongjiang",
@@ -260,16 +270,6 @@
    "date": "2026-12-09",
    "summary": "本项目由中国移动通信集团内蒙古有限公司包头分公司组织实施。包头分公司现启动昆区等5处自有房屋引商项目招募工作，自治区范围内符合资格要求的意向合作商均可报名参与竞",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56381.html",
-   "status": "on"
-  },
-  {
-   "id": "56380",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "中国移动包头分公司2026年部分自营厅引商招募公告",
-   "date": "2026-12-09",
-   "summary": "本项目由中国移动通信集团内蒙古有限公司包头分公司组织实施。包头分公司现启动昆区等7家自营厅引商项目招募工作，自治区范围内符合资格要求的意向合作商均可报名参与竞争",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56380.html",
    "status": "on"
   },
   {
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 101,
-   "active": 101,
+   "count": 102,
+   "active": 102,
    "removed": 0,
-   "updated": "2026-12-11 19:13"
+   "updated": "2026-12-14 12:41"
   },
   {
    "section": "liaoning",
