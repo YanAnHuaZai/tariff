@@ -17,8 +17,8 @@
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-15 07:08:44",
-   "changed": false,
+   "fetch": "2026-12-15 04:51:12",
+   "changed": true,
    "add": 1,
    "del": 1,
    "mod": 0,
@@ -31,21 +31,22 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-15 06:57:14",
+   "fetch": "2026-12-15 04:52:37",
    "changed": true,
-   "add": 18,
+   "add": 4,
    "del": 0,
-   "mod": 0,
+   "mod": 10,
    "rst": 0,
    "samples": [
-    "重庆：视频彩铃5G黄金会员包"
+    "吉林：云智手机体验版",
+    "河南：天翼魔方宽带300M宽带186天"
    ]
   },
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-15 06:45:07",
-   "changed": false,
+   "fetch": "2026-12-15 04:35:11",
+   "changed": true,
    "add": 0,
    "del": 0,
    "mod": 1,
