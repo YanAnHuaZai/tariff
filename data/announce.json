@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-15 17:29",
+ "updated": "2026-12-15 19:37",
  "count": 176,
  "items": [
+  {
+   "id": "56463",
+   "prov": "guangxi",
+   "prov_name": "广西",
+   "title": "2026年12月“民有所呼 我必有应”之总经理接待日活动",
+   "date": "2026-12-15",
+   "summary": "亲爱的广西移动用户， 为向您提供更优质的服务， 我们将于 2026年12月17日 上午 开展“总经理接待日”活动。 诚挚期待与您面对面交流， 倾听您的想法，解答",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56463.html",
+   "status": "on"
+  },
   {
    "id": "56462",
    "prov": "tianjin",
@@ -590,16 +600,6 @@
    "date": "2026-11-30",
    "summary": "尊敬的海南移动客户： 您好！感谢您长期以来对中国移动的支持。因业务优化，流量、硬件、宽带类等活动产品将于2026年12月31日正式下线，下线后全渠道不再受理活动",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56376.html",
-   "status": "on"
-  },
-  {
-   "id": "56333",
-   "prov": "guangxi",
-   "prov_name": "广西",
-   "title": "关于广西移动公司业务下线的公告",
-   "date": "2026-11-30",
-   "summary": "尊敬的客户: 您好！由于我公司业务调整，需下线视频、阅读、短剧等业务（业务清单详见附件），相关业务即将停止提供服务，计划于2026年12月31日进行下线处理，业",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56333.html",
    "status": "on"
   },
   {
@@ -1919,10 +1919,10 @@
   {
    "section": "guangxi",
    "name": "广西",
-   "count": 1395,
-   "active": 1395,
+   "count": 1396,
+   "active": 1396,
    "removed": 0,
-   "updated": "2026-12-11 19:13"
+   "updated": "2026-12-15 19:37"
   },
   {
    "section": "hainan",
