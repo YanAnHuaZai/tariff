@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-15 22:27",
+ "updated": "2026-12-15 23:08",
  "count": 176,
  "items": [
+  {
+   "id": "56465",
+   "prov": "tianjin",
+   "prov_name": "天津",
+   "title": "关于天津移动系统升级的公告",
+   "date": "2026-12-15",
+   "summary": "尊敬的客户： 您好！ 为向您提供更优质的通信服务，我公司将于2026年12月15日23:00-次日7:00进行系统升级，期间可能会影响电子渠道等各类业务的查询和",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56465.html",
+   "status": "on"
+  },
   {
    "id": "56463",
    "prov": "guangxi",
@@ -730,16 +740,6 @@
    "date": "2026-11-27",
    "summary": "尊敬的客户： 您好！ 为进一步优化业务服务，咪咕视讯、咪咕阅读、移动云电脑、PLUS会员、12580惠出行、G3视讯等4738个产品包将于2026年12月27日",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56299.html",
-   "status": "on"
-  },
-  {
-   "id": "56298",
-   "prov": "tianjin",
-   "prov_name": "天津",
-   "title": "关于咪咕视频部分资费下线的公告",
-   "date": "2026-11-27",
-   "summary": "尊敬的客户： 您好！ 感谢您对咪咕视频业务的支持与使用。因业务发展调整，自2026年11月30日24时起，咪咕视频以下业务产品（具体清单附后）将下线停服，已订购",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56298.html",
    "status": "on"
   },
   {
@@ -1775,10 +1775,10 @@
   {
    "section": "tianjin",
    "name": "天津",
-   "count": 52,
-   "active": 52,
+   "count": 53,
+   "active": 53,
    "removed": 0,
-   "updated": "2026-12-15 17:29"
+   "updated": "2026-12-15 23:08"
   },
   {
    "section": "hebei",
