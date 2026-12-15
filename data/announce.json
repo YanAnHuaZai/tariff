@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-15 15:13",
+ "updated": "2026-12-15 17:29",
  "count": 176,
  "items": [
+  {
+   "id": "56462",
+   "prov": "tianjin",
+   "prov_name": "天津",
+   "title": "关于天津移动云盘8T云空间包权益调整的公告",
+   "date": "2026-12-15",
+   "summary": "尊敬的客户： 您好！感谢您一直以来对天津移动云盘的支持与信任。为持续优化产品服务，我公司将于2027年1月1日起，对天津移动云盘8T云空间包的部分权益进行调整，",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56462.html",
+   "status": "on"
+  },
+  {
+   "id": "56461",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于2026年5G八期第三批无线主设备等项目8批次派工单基站电磁环境现状检测结果的公示",
+   "date": "2026-12-15",
+   "summary": "尊敬的客户： 根据《关于印发通信基站环境保护工作备忘录的通知》(环办辐射函[2017]1990号)，我公司委托中捷通信有限公司对登记备案的2026年5G八期第三",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56461.html",
+   "status": "on"
+  },
+  {
+   "id": "56460",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于12580惠到家乐享版（15元包月）业务下线的公告",
+   "date": "2026-12-15",
+   "summary": "尊敬的客户： 因业务优化调整，自2027年1月20日24时起，12580惠到家乐享版（15元包月）业务将下线并停止提供服务，已订购该业务的用户，将为您自动办理退",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56460.html",
+   "status": "on"
+  },
   {
    "id": "56459",
    "prov": "tianjin",
@@ -260,26 +290,6 @@
    "date": "2026-12-10",
    "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月17日22:00至次日10:00进行业务支撑系统升级，调整期间，全省营业系统、10086系统业",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56424.html",
-   "status": "on"
-  },
-  {
-   "id": "56423",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年12月16日系统升级公告",
-   "date": "2026-12-10",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月16日22:00至次日10:00进行业务支撑系统升级，调整期间，全省营业系统、10086系统业",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56423.html",
-   "status": "on"
-  },
-  {
-   "id": "56422",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年12月14日系统升级公告",
-   "date": "2026-12-10",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月14日22:00至次日10:00进行业务支撑系统升级，调整期间，全省营业系统、10086系统业",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56422.html",
    "status": "on"
   },
   {
@@ -820,16 +830,6 @@
    "date": "2026-11-24",
    "summary": "我们依据《个人信息保护法》《未成年人保护法》《儿童个人信息网络保护规定》《未成年人网络保护条例》等法律法规，特向您清晰、透明地说明我们如何处理敏感个人信息以及未",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nx/index_951_951_detail_56268.html",
-   "status": "on"
-  },
-  {
-   "id": "56262",
-   "prov": "tianjin",
-   "prov_name": "天津",
-   "title": "关于139邮箱、新通话、移动云盘、移动云手机 部分资费下线的公告",
-   "date": "2026-11-24",
-   "summary": "尊敬的客户： 您好！ 为进一步优化业务服务，139邮箱124项权益包、新通话34项产品包、移动云盘136项资费、移动云手机44项会员权益拟于2026年11月30",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56262.html",
    "status": "on"
   },
   {
@@ -1775,10 +1775,10 @@
   {
    "section": "tianjin",
    "name": "天津",
-   "count": 51,
-   "active": 51,
+   "count": 52,
+   "active": 52,
    "removed": 0,
-   "updated": "2026-12-15 15:13"
+   "updated": "2026-12-15 17:29"
   },
   {
    "section": "hebei",
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4357,
-   "active": 4357,
+   "count": 4359,
+   "active": 4359,
    "removed": 0,
-   "updated": "2026-12-14 17:04"
+   "updated": "2026-12-15 17:29"
   },
   {
    "section": "zhejiang",
