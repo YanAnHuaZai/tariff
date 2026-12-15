@@ -3,15 +3,13 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-15 19:21:48",
+   "fetch": "2026-12-15 21:32:31",
    "changed": true,
    "add": 0,
-   "del": 1,
+   "del": 0,
    "mod": 0,
-   "rst": 0,
-   "samples": [
-    "北京：AI豆倍享合约"
-   ]
+   "rst": 1,
+   "samples": []
   },
   {
    "key": "unicom",
@@ -31,7 +29,7 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-15 19:08:17",
+   "fetch": "2026-12-15 21:22:38",
    "changed": false,
    "add": 0,
    "del": 28,
@@ -46,7 +44,7 @@
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-15 19:10:54",
+   "fetch": "2026-12-15 21:19:18",
    "changed": false,
    "add": 0,
    "del": 0,
