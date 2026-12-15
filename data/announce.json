@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-15 23:08",
+ "updated": "2026-12-16 01:13",
  "count": 176,
  "items": [
+  {
+   "id": "56467",
+   "prov": "shanghai",
+   "prov_name": "上海",
+   "title": "业务系统升级公告",
+   "date": "2026-12-16",
+   "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月16日23:00至12月17日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56467.html",
+   "status": "on"
+  },
+  {
+   "id": "56466",
+   "prov": "shanghai",
+   "prov_name": "上海",
+   "title": "关于2027年度中国移动通信集团上海有限公司浦东区公司公开寻源租赁营业厅用房公示（上半年）",
+   "date": "2026-12-16",
+   "summary": "中国移动通信集团上海有限公司浦东区公司以公开方式寻源租赁营业厅用房的需求。现结合2027年1月-6月份浦东区公司营业厅租约到期情况、房东情况，通过公开方式开展营",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56466.html",
+   "status": "on"
+  },
   {
    "id": "56465",
    "prov": "tianjin",
@@ -713,16 +733,6 @@
    "status": "on"
   },
   {
-   "id": "56302",
-   "prov": "shanghai",
-   "prov_name": "上海",
-   "title": "业务下线公告 （2026年11月批）",
-   "date": "2026-11-30",
-   "summary": "尊敬的用户： 感谢您长期以来对我们服务的支持与使用。因业务运营策略调整，部分产品将于2026年12月31日24：00正式下线并停止相关服务，具体下线产品清单详见",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56302.html",
-   "status": "on"
-  },
-  {
    "id": "56300",
    "prov": "fujian",
    "prov_name": "福建",
@@ -800,16 +810,6 @@
    "date": "2026-11-25",
    "summary": "尊敬的客户： 您好！ 为进一步提升网络质量，为广大客户提供优质通信服务，我司将对部分通信设备开展倒换应急演练。依据《中华人民共和国电信条例》相关规定，现将演练提",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/bj/index_100_100_detail_56272.html",
-   "status": "on"
-  },
-  {
-   "id": "56271",
-   "prov": "shanghai",
-   "prov_name": "上海",
-   "title": "业务系统升级公告",
-   "date": "2026-11-25",
-   "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年11月25日23:00至11月26日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56271.html",
    "status": "on"
   },
   {
@@ -1831,10 +1831,10 @@
   {
    "section": "shanghai",
    "name": "上海",
-   "count": 205,
-   "active": 205,
+   "count": 207,
+   "active": 207,
    "removed": 0,
-   "updated": "2026-12-14 14:59"
+   "updated": "2026-12-16 01:13"
   },
   {
    "section": "jiangsu",

@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-14 14:59",
- "count": 205,
+ "updated": "2026-12-16 01:13",
+ "count": 207,
  "items": [
+  {
+   "id": "56467",
+   "title": "业务系统升级公告",
+   "date": "2026-12-16",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56467.html",
+   "status": "on",
+   "first_seen": "2026-12-16 01:13",
+   "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月16日23:00至12月17日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停业务查询、办理、充值及各类提醒等服务，但不影响正常通信。由此给您带来的不便，我们",
+   "content": "<p>尊敬的客户：</p>\n<p>&nbsp; &nbsp; &nbsp;&nbsp;您好，为进一步提升客户服务质量，我公司计划于<a date=\"1797382800000\" style=\"color:inherit\">2026年12月16日</a>23:00至12月17日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停业务查询、办理、充值及各类提醒等服务，但不影响正常通信。由此给您带来的不便，我们深表歉意，敬请谅解。</p>\n<p>&nbsp; &nbsp; &nbsp; 特此通知。</p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p style=\"text-align:right\">中国移动通信集团上海有限公司</p>\n<p style=\"text-align:right\"><a date=\"1750208400000\" style=\"color:inherit\">&nbsp;</a><a date=\"1774227600000\" style=\"color:inherit\">2026年12月16日</a></p>",
+   "attachments": []
+  },
+  {
+   "id": "56466",
+   "title": "关于2027年度中国移动通信集团上海有限公司浦东区公司公开寻源租赁营业厅用房公示（上半年）",
+   "date": "2026-12-16",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56466.html",
+   "status": "on",
+   "first_seen": "2026-12-16 01:13",
+   "summary": "中国移动通信集团上海有限公司浦东区公司以公开方式寻源租赁营业厅用房的需求。现结合2027年1月-6月份浦东区公司营业厅租约到期情况、房东情况，通过公开方式开展营业厅用房寻源，本次拟公开租赁需求共3处（详见附件）。 附件1：中国移动通信集团上",
+   "content": "<p><br>\n</p>\n<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;中国移动通信集团上海有限公司浦东区公司以公开方式寻源租赁营业厅用房的需求。现结合<a date=\"1796967661353\" style=\"color:inherit\">2027年1月</a>-6月份浦东区公司营业厅租约到期情况、房东情况，通过公开方式开展营业厅用房寻源，本次拟公开租赁需求共3处（详见附件）。</p>\n<p><a href=\"https://www.10086.cn/uploadBaseDir/content/pdf/20261211/20261211135644353xk3.pdf\" target=\"_blank\" download=\"附件1：中国移动通信集团上海有限公司营业厅租赁资格条件与基本要求.pdf\">附件1：中国移动通信集团上海有限公司营业厅租赁资格条件与基本要求.pdf</a></p>\n<p><a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261211/202612111356540614WE.xlsx\" target=\"_blank\" download=\"附件2：公开方式寻源租赁营业厅用房需求（浦东）2027上半年 .xlsx\">附件2：公开方式寻源租赁营业厅用房需求（浦东）2027上半年 .xlsx</a></p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p style=\"text-align:right\">中国移动通信集团上海有限公司</p>\n<p style=\"text-align:right\"><a date=\"1750208400000\" style=\"color:inherit\">&nbsp;</a><a date=\"1774227600000\" style=\"color:inherit\">2026年12月16日</a></p>",
+   "attachments": [
+    {
+     "name": "附件1：中国移动通信集团上海有限公司营业厅租赁资格条件与基本要求.pdf",
+     "url": "https://www.10086.cn/uploadBaseDir/content/pdf/20261211/20261211135644353xk3.pdf"
+    },
+    {
+     "name": "附件2：公开方式寻源租赁营业厅用房需求（浦东）2027上半年 .xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261211/202612111356540614WE.xlsx"
+    }
+   ]
+  },
   {
    "id": "56439",
    "title": "业务系统升级公告",
@@ -1745,6 +1776,6 @@
  ],
  "section": "shanghai",
  "name": "上海",
- "active": 205,
+ "active": 207,
  "removed": 0
 }
