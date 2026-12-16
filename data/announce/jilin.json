@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-15 15:13",
- "count": 103,
+ "updated": "2026-12-16 14:49",
+ "count": 104,
  "items": [
+  {
+   "id": "56470",
+   "title": "关于12580惠到家乐享版（15元包月）业务下线的公告",
+   "date": "2026-12-16",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56470.html",
+   "status": "on",
+   "first_seen": "2026-12-16 14:49",
+   "summary": "尊敬的客户： 因业务优化调整，自2027年1月20日24时起，12580惠到家乐享版（15元包月）业务将下线并停止提供服务，已订购该业务的用户，将为您自动办理退订，业务下线后不再收取相关费用。 您也可以提前通过以下方式自行退订：打开“中国移",
+   "content": "<p></p>\n<p>尊敬的客户：</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;因业务优化调整，自2027年1月20日24时起，12580惠到家乐享版（15元包月）业务将下线并停止提供服务，已订购该业务的用户，将为您自动办理退订，业务下线后不再收取相关费用。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;您也可以提前通过以下方式自行退订：打开“中国移动”APP，进入“已订业务”退订，或者拨打10086客服进行退订。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;感谢您的理解与支持。如有疑问，可致电10086咨询。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;特此公告。</p>\n<p><br>\n</p>\n<p></p>\n<p><br>\n</p>\n<p style=\"text-align:right\"><br>\n</p>\n<p style=\"text-align:right\"><br>\n</p>\n<p style=\"text-align:right\"></p>\n<p style=\"color:rgb(255, 0, 0);text-align:right\">中国移动通信集团吉林有限公司</p>\n<p style=\"color:rgb(255, 0, 0);text-align:right\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2026年12月16日</p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p style=\"text-align:right\"></p>",
+   "attachments": []
+  },
   {
    "id": "56458",
    "title": "流量优先级使用顺序公告",
@@ -863,6 +874,6 @@
  ],
  "section": "jilin",
  "name": "吉林",
- "active": 103,
+ "active": 104,
  "removed": 0
 }

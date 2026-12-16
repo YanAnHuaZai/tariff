@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-16 12:53",
+ "updated": "2026-12-16 14:49",
  "count": 176,
  "items": [
+  {
+   "id": "56470",
+   "prov": "jilin",
+   "prov_name": "吉林",
+   "title": "关于12580惠到家乐享版（15元包月）业务下线的公告",
+   "date": "2026-12-16",
+   "summary": "尊敬的客户： 因业务优化调整，自2027年1月20日24时起，12580惠到家乐享版（15元包月）业务将下线并停止提供服务，已订购该业务的用户，将为您自动办理退",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56470.html",
+   "status": "on"
+  },
   {
    "id": "56468",
    "prov": "hunan",
@@ -1253,16 +1263,6 @@
    "status": "on"
   },
   {
-   "id": "54850",
-   "prov": "jilin",
-   "prov_name": "吉林",
-   "title": "关于吉林移动吉祥号码档位规则的公示",
-   "date": "2026-04-17",
-   "summary": "中国移动通信集团吉林有限公司 2026年4月17日",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_54850.html",
-   "status": "on"
-  },
-  {
    "id": "54675",
    "prov": "guizhou",
    "prov_name": "贵州",
@@ -1815,10 +1815,10 @@
   {
    "section": "jilin",
    "name": "吉林",
-   "count": 103,
-   "active": 103,
+   "count": 104,
+   "active": 104,
    "removed": 0,
-   "updated": "2026-12-15 15:13"
+   "updated": "2026-12-16 14:49"
   },
   {
    "section": "heilongjiang",
