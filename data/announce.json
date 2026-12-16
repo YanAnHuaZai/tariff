@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-16 07:52",
+ "updated": "2026-12-16 10:39",
  "count": 176,
  "items": [
+  {
+   "id": "56468",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于云WIFI尊享包（储备）产品停服的公告",
+   "date": "2026-12-16",
+   "summary": "尊敬的用户： 您好！ 为进一步优化业务服务感知，保障客户知情权，针对部分停服产品进行下线，现将有关事项公告如下： 一、涉及业务 本次涉及 1项产品，产品名称为：",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56468.html",
+   "status": "on"
+  },
   {
    "id": "56467",
    "prov": "shanghai",
@@ -470,16 +480,6 @@
    "date": "2026-12-07",
    "summary": "尊敬的移动用户： 您好！ 为提升系统性能给客户提供更好的服务，2026年12月10日晚23:00点至次日7:00点我公司将进行系统紧急维护升级，升级期间会停止营",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sd/index_531_531_detail_56363.html",
-   "status": "on"
-  },
-  {
-   "id": "56361",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于“移动甄选会员(惠出行白金版)”下架的公告",
-   "date": "2026-12-04",
-   "summary": "尊敬的客户： 因品牌方资费将下线并停止提供服务，移动甄选会员(惠出行白金版)权益包将于2026年12月7日起暂停销售。对于已订购的存量用户，我们将统一通过系统后",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56361.html",
    "status": "on"
   },
   {
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 80,
-   "active": 80,
+   "count": 81,
+   "active": 81,
    "removed": 0,
-   "updated": "2026-12-14 17:04"
+   "updated": "2026-12-16 10:39"
   },
   {
    "section": "guangdong",
