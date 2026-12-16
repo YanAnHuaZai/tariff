@@ -3,15 +3,13 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-16 13:02:55",
+   "fetch": "2026-12-16 15:20:28",
    "changed": true,
-   "add": 5,
+   "add": 0,
    "del": 0,
    "mod": 0,
-   "rst": 0,
-   "samples": [
-    "河南：10元语音包"
-   ]
+   "rst": 1,
+   "samples": []
   },
   {
    "key": "unicom",
@@ -31,22 +29,22 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-16 12:48:17",
+   "fetch": "2026-12-16 15:04:19",
    "changed": true,
-   "add": 8,
+   "add": 4,
    "del": 0,
    "mod": 0,
    "rst": 0,
    "samples": [
-    "广西：派卡提速包-500M",
-    "贵州：黄金权益包"
+    "辽宁：5G畅享59元套餐-辽宁",
+    "云南：云电竞30元10小时卡"
    ]
   },
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-16 12:36:40",
-   "changed": true,
+   "fetch": "2026-12-16 14:59:08",
+   "changed": false,
    "add": 0,
    "del": 11,
    "mod": 4,
