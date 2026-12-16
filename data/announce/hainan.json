@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-10 18:40",
- "count": 645,
+ "updated": "2026-12-16 12:53",
+ "count": 646,
  "items": [
+  {
+   "id": "56469",
+   "title": "关于我司将于2026年12月17日00：00-07：00进行系统升级的公告",
+   "date": "2026-12-15",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56469.html",
+   "status": "on",
+   "first_seen": "2026-12-16 12:52",
+   "summary": "尊敬的客户： 您好！为给客户提供更优质的服务，我公司将于2026年12月17日00：00-07：00进行系统升级，升级期间，全省营业系统、10086系统业务办理将出现中断情况；网上营业厅、掌上营业厅、短信营业厅、自助终端等所有渠道充值、查询",
+   "content": "<p>尊敬的客户：&nbsp;</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;您好！为给客户提供更优质的服务，我公司将于<a data-cal-date=\"2026-12-17 09:00\" style=\"background-color:rgb(255, 255, 255);color:inherit\">2026年12月17日</a>00：00-07：00进行系统升级，升级期间，全省营业系统、10086系统业务办理将出现中断情况；网上营业厅、掌上营业厅、短信营业厅、自助终端等所有渠道充值、查询、受理业务将出现中断情况。 给您带来不便，敬请谅解。 咨询电话:10086</p>\n<p><p setedaria=\"true\" tabindex=\"0\" style=\"color:rgb(51, 51, 51);text-align:right;background-color:rgb(255, 255, 255)\">中国移动通信集团海南有限公司</p>\n<p setedaria=\"true\" tabindex=\"0\" style=\"color:rgb(51, 51, 51);text-align:right;background-color:rgb(255, 255, 255)\">2026年12月15日</p>\n<br>\n</p>",
+   "attachments": []
+  },
   {
    "id": "56425",
    "title": "关于我司将于2026年12月10日00：00-07：00进行系统升级的公告",
@@ -5251,6 +5262,6 @@
  ],
  "section": "hainan",
  "name": "海南",
- "active": 645,
+ "active": 646,
  "removed": 0
 }

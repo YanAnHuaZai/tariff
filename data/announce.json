@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 10:39",
+ "updated": "2026-12-16 12:53",
  "count": 176,
  "items": [
   {
@@ -30,6 +30,16 @@
    "date": "2026-12-16",
    "summary": "中国移动通信集团上海有限公司浦东区公司以公开方式寻源租赁营业厅用房的需求。现结合2027年1月-6月份浦东区公司营业厅租约到期情况、房东情况，通过公开方式开展营",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56466.html",
+   "status": "on"
+  },
+  {
+   "id": "56469",
+   "prov": "hainan",
+   "prov_name": "海南",
+   "title": "关于我司将于2026年12月17日00：00-07：00进行系统升级的公告",
+   "date": "2026-12-15",
+   "summary": "尊敬的客户： 您好！为给客户提供更优质的服务，我公司将于2026年12月17日00：00-07：00进行系统升级，升级期间，全省营业系统、10086系统业务办理",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56469.html",
    "status": "on"
   },
   {
@@ -620,16 +630,6 @@
    "date": "2026-12-01",
    "summary": "尊敬的客户： 2026年12月4日00:00至06:00，上海移动为进一步提升语音网络能力与服务质量，将对网间紧急特服（110）话务路由进行优化。期间部分网间通",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56327.html",
-   "status": "on"
-  },
-  {
-   "id": "56376",
-   "prov": "hainan",
-   "prov_name": "海南",
-   "title": "海南移动流量、硬件、宽带等业务下线公告",
-   "date": "2026-11-30",
-   "summary": "尊敬的海南移动客户： 您好！感谢您长期以来对中国移动的支持。因业务优化，流量、硬件、宽带类等活动产品将于2026年12月31日正式下线，下线后全渠道不再受理活动",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56376.html",
    "status": "on"
   },
   {
@@ -1927,10 +1927,10 @@
   {
    "section": "hainan",
    "name": "海南",
-   "count": 645,
-   "active": 645,
+   "count": 646,
+   "active": 646,
    "removed": 0,
-   "updated": "2026-12-10 18:40"
+   "updated": "2026-12-16 12:53"
   },
   {
    "section": "chongqing",
