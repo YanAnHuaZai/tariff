@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-16 16:12",
+ "updated": "2026-12-16 19:04",
  "count": 176,
  "items": [
+  {
+   "id": "56473",
+   "prov": "guangxi",
+   "prov_name": "广西",
+   "title": "关于2027年互联网合作渠道引入的公示",
+   "date": "2026-12-16",
+   "summary": "一、公示内容 我公司分别于2026年7月22日、11月27日发布第一期、第二期互联网合作渠道招募公告。其中，第一期招募具备固定触点资源、可在自有平台（APP、小",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56473.html",
+   "status": "on"
+  },
+  {
+   "id": "56472",
+   "prov": "guangxi",
+   "prov_name": "广西",
+   "title": "中国移动广西公司百色分公司2026-2028年第四批营业厅合作商引入项目结果公告",
+   "date": "2026-12-16",
+   "summary": "中国移动通信集团广西有限公司百色分公司开展2026-2028年第四批营业厅合作引入项目的招商评选工作，于2026年12月4日在中国移动官方网站（https://",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56472.html",
+   "status": "on"
+  },
   {
    "id": "56471",
    "prov": "heilongjiang",
@@ -523,16 +543,6 @@
    "status": "on"
   },
   {
-   "id": "56354",
-   "prov": "guangxi",
-   "prov_name": "广西",
-   "title": "2026年第50周割接业务公告",
-   "date": "2026-12-04",
-   "summary": "尊敬的客户： 为了给您提供更好的服务，我公司定于以下时间进行系统升级，在此期间业务影响如下。 一、2026年12月8日23：00-12月9日5：00，在此期间影",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56354.html",
-   "status": "on"
-  },
-  {
    "id": "56351",
    "prov": "hainan",
    "prov_name": "海南",
@@ -570,16 +580,6 @@
    "date": "2026-12-04",
    "summary": "尊敬的客户： 为了更好地服务广大移动客户，中国移动福建公司将于2026年12月7日23:15-12月8日07:00期间对系统进行优化升级，届时将影响客户当月相关",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_55190.html",
-   "status": "on"
-  },
-  {
-   "id": "56352",
-   "prov": "guangxi",
-   "prov_name": "广西",
-   "title": "2026-2028年百色公司第四批营业厅合作引入项目招商公告",
-   "date": "2026-12-03",
-   "summary": "本招商项目2026-2028年百色移动第四批营业厅合作商引入项目，招商人为中国移动通信集团广西有限公司百色分公司，项目已具备招商条件，现对该项目的进行公开招商，",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56352.html",
    "status": "on"
   },
   {
@@ -1919,10 +1919,10 @@
   {
    "section": "guangxi",
    "name": "广西",
-   "count": 1396,
-   "active": 1396,
+   "count": 1398,
+   "active": 1398,
    "removed": 0,
-   "updated": "2026-12-15 19:37"
+   "updated": "2026-12-16 19:04"
   },
   {
    "section": "hainan",
