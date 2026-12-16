@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-16 15:23",
+ "updated": "2026-12-16 16:12",
  "count": 176,
  "items": [
+  {
+   "id": "56471",
+   "prov": "heilongjiang",
+   "prov_name": "黑龙江",
+   "title": "关于“和留言”系列业务功能升级为“移动来电管家-轻享版”功能的公告",
+   "date": "2026-12-16",
+   "summary": "尊敬的客户： 为进一步优化产品服务体验、统一业务服务体系，2027月1月1日起，我司将陆续对原“和留言”“和留言升级版”两项业务功能整合升级为“移动来电管家-轻",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56471.html",
+   "status": "on"
+  },
   {
    "id": "56470",
    "prov": "jilin",
@@ -580,16 +590,6 @@
    "date": "2026-12-03",
    "summary": "为保护和改善环境，保障公众健康，实现通信行业和环境保护和谐发展的新局面。中国移动通信集团甘肃有限公司认真贯彻执行《中华人民共和国生态环境法典》以及《通信基站环境",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/gs/index_931_931_detail_56348.html",
-   "status": "on"
-  },
-  {
-   "id": "56345",
-   "prov": "heilongjiang",
-   "prov_name": "黑龙江",
-   "title": "关于黑龙江移动系统升级优化的公告（2026-12）",
-   "date": "2026-12-03",
-   "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月7日23:00至12月8日07:00进行系统升级，包括但不限于中国移动APP承载的业务",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56345.html",
    "status": "on"
   },
   {
@@ -1818,15 +1818,15 @@
    "count": 104,
    "active": 104,
    "removed": 0,
-   "updated": "2026-12-16 15:23"
+   "updated": "2026-12-16 14:49"
   },
   {
    "section": "heilongjiang",
    "name": "黑龙江",
-   "count": 124,
-   "active": 124,
+   "count": 125,
+   "active": 125,
    "removed": 0,
-   "updated": "2026-12-14 09:29"
+   "updated": "2026-12-16 16:12"
   },
   {
    "section": "shanghai",
