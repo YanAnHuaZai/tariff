@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-17 09:53",
+ "updated": "2026-12-17 10:39",
  "count": 176,
  "items": [
+  {
+   "id": "56475",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "乌市分公司关于2026年新城营业厅引商入柜引入项目的公告",
+   "date": "2026-12-17",
+   "summary": "一、货物名称、数量及主要技术参数： 引商入柜名称 房屋地址 整体面积（平方米） 引入面积 （平方米) 引入数量 （家） 终端合约销量 子任务量 5G终端合约量 ",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56475.html",
+   "status": "on"
+  },
   {
    "id": "56474",
    "prov": "hainan",
@@ -430,16 +440,6 @@
    "date": "2026-12-10",
    "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月15日23:00至2026年12月16日7:00进行系统升级，期间将暂停（影响或部分影",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56404.html",
-   "status": "on"
-  },
-  {
-   "id": "56403",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "中国移动内蒙古公司系统优化升级公告",
-   "date": "2026-12-10",
-   "summary": "尊敬的客户： 您好！ 为不断提高客户服务水平，持续提升客户服务质量，我公司将于2026年12月10日23点- 12月11日7点进行系统优化升级。届时，各营业网点",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56403.html",
    "status": "on"
   },
   {
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 103,
-   "active": 103,
+   "count": 104,
+   "active": 104,
    "removed": 0,
-   "updated": "2026-12-14 19:34"
+   "updated": "2026-12-17 10:39"
   },
   {
    "section": "liaoning",
@@ -1930,7 +1930,7 @@
    "count": 647,
    "active": 647,
    "removed": 0,
-   "updated": "2026-12-17 09:53"
+   "updated": "2026-12-17 10:39"
   },
   {
    "section": "chongqing",
