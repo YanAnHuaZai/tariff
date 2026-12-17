@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-17 17:35",
+ "updated": "2026-12-17 19:48",
  "count": 176,
  "items": [
+  {
+   "id": "56480",
+   "prov": "henan",
+   "prov_name": "河南",
+   "title": "中国移动通信集团河南有限公司 敏感个人信息及未满十四周岁未成年人个人信息处理规则",
+   "date": "2026-12-17",
+   "summary": "我们依据《个人信息保护法》《未成年人保护法》《儿童个人信息网络保护规定》《未成年人网络保护条例》等法律法规，特向您清晰、透明地说明我们如何处理敏感个人信息以及未",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ha/index_371_371_detail_56480.html",
+   "status": "on"
+  },
   {
    "id": "56479",
    "prov": "hunan",
@@ -1213,16 +1223,6 @@
    "status": "on"
   },
   {
-   "id": "55464",
-   "prov": "henan",
-   "prov_name": "河南",
-   "title": "关于河南移动业务支撑系统国产化数据库割接上线的公告",
-   "date": "2026-07-16",
-   "summary": "尊敬的客户： 为了向广大客户提供更加优质的服务，中国移动通信集团河南有限公司将于2026年7月16日21:00--2026年7月17日7:00进行系统升级，在此",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ha/index_371_371_detail_55464.html",
-   "status": "on"
-  },
-  {
    "id": "55360",
    "prov": "guizhou",
    "prov_name": "贵州",
@@ -1887,10 +1887,10 @@
   {
    "section": "henan",
    "name": "河南",
-   "count": 69,
-   "active": 69,
+   "count": 70,
+   "active": 70,
    "removed": 0,
-   "updated": "2026-12-02 18:55"
+   "updated": "2026-12-17 19:48"
   },
   {
    "section": "hubei",
