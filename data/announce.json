@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-17 08:40",
+ "updated": "2026-12-17 09:53",
  "count": 176,
  "items": [
+  {
+   "id": "56474",
+   "prov": "hainan",
+   "prov_name": "海南",
+   "title": "椰岛天猫权益包产品下线公告",
+   "date": "2026-12-17",
+   "summary": "尊敬的海南移动客户： 您好！因权益合作方内部业务调整，我司将于2027年1月31日下线“椰岛天猫权益包”产品。为保障您的权益，我们将于2027年1月31日统一为",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56474.html",
+   "status": "on"
+  },
   {
    "id": "56473",
    "prov": "guangxi",
@@ -620,16 +630,6 @@
    "date": "2026-12-01",
    "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月31日24时起，我司咪咕视频等产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件清单",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56378.html",
-   "status": "on"
-  },
-  {
-   "id": "56375",
-   "prov": "hainan",
-   "prov_name": "海南",
-   "title": "关于椰岛换电月包（科达）产品资费下线的公告",
-   "date": "2026-12-01",
-   "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月31日24时起，我司椰岛换电月包（科达）产品资费将下线并停止提供服务。 已订购椰岛换电月包（科达）业务资费",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56375.html",
    "status": "on"
   },
   {
@@ -1927,10 +1927,10 @@
   {
    "section": "hainan",
    "name": "海南",
-   "count": 646,
-   "active": 646,
+   "count": 647,
+   "active": 647,
    "removed": 0,
-   "updated": "2026-12-16 12:53"
+   "updated": "2026-12-17 09:53"
   },
   {
    "section": "chongqing",
