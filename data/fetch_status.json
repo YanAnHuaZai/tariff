@@ -42,8 +42,8 @@
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-17 03:27:33",
-   "changed": true,
+   "fetch": "2026-12-17 06:03:53",
+   "changed": false,
    "add": 8,
    "del": 2,
    "mod": 5,
