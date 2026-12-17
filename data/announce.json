@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-17 16:54",
+ "updated": "2026-12-17 17:35",
  "count": 176,
  "items": [
+  {
+   "id": "56479",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "系统升级通知",
+   "date": "2026-12-17",
+   "summary": "为提升服务水平，我公司将于2026年12月21日23:00至12月22日7:00期间对业务系统进行升级。届时，营业厅、银行代收、短信营业厅、网上营业厅、中国移动",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56479.html",
+   "status": "on"
+  },
   {
    "id": "56476",
    "prov": "neimenggu",
@@ -200,6 +210,16 @@
    "date": "2026-12-15",
    "summary": "根据生态环境部(原环境保护部)、工业和信息化部、中国电信集团有限公司、中国移动通信集团公司、中国联合网络通信集团有限公司和中国铁塔股份有限公司共同签署的《通信基",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/he/index_311_311_detail_56456.html",
+   "status": "on"
+  },
+  {
+   "id": "56478",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于移动爱购商城会员产品流量礼包升级更名的公告",
+   "date": "2026-12-14",
+   "summary": "尊敬的客户： 为持续优化会员权益体系、丰富会员选择，自2026年12月18日起，任我选系列会员原有的“流量礼包”将升级更名为“好礼月月领”（具体可领取权益以实际",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56478.html",
    "status": "on"
   },
   {
@@ -403,16 +423,6 @@
    "status": "on"
   },
   {
-   "id": "56424",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年12月17日系统升级公告",
-   "date": "2026-12-10",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月17日22:00至次日10:00进行业务支撑系统升级，调整期间，全省营业系统、10086系统业",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56424.html",
-   "status": "on"
-  },
-  {
    "id": "56421",
    "prov": "hunan",
    "prov_name": "湖南",
@@ -470,16 +480,6 @@
    "date": "2026-12-09",
    "summary": "尊敬的中国移动客户： 为了给您提供更加优质的AI豆服务，中国移动计划于2026年12月15日23:00至12月16日07:00对AI豆相关系统进行升级。升级期间",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56400.html",
-   "status": "on"
-  },
-  {
-   "id": "56377",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于部分业务活动下线通告",
-   "date": "2026-12-08",
-   "summary": "尊敬的客户：您好！ 为持续优化宽带业务结构，推进产品迭代升级，我公司将于2026年12月9日起下线部分业务活动。由于业务调整给您带来的不便敬请谅解，感谢您对中国",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56377.html",
    "status": "on"
   },
   {
@@ -1802,7 +1802,7 @@
    "count": 105,
    "active": 105,
    "removed": 0,
-   "updated": "2026-12-17 16:54"
+   "updated": "2026-12-17 17:35"
   },
   {
    "section": "liaoning",
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4359,
-   "active": 4359,
+   "count": 4360,
+   "active": 4360,
    "removed": 0,
-   "updated": "2026-12-15 17:29"
+   "updated": "2026-12-17 17:35"
   },
   {
    "section": "zhejiang",
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 81,
-   "active": 81,
+   "count": 82,
+   "active": 82,
    "removed": 0,
-   "updated": "2026-12-16 10:39"
+   "updated": "2026-12-17 17:35"
   },
   {
    "section": "guangdong",
