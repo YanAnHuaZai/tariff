@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-17 23:45",
+ "updated": "2026-12-18 01:50",
  "count": 176,
  "items": [
+  {
+   "id": "56481",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "2026年湖北移动电子渠道合作招募公告",
+   "date": "2026-12-18",
+   "summary": "【携手共创数字未来，诚邀您加入湖北移动互联网合作新篇章！】 为进一步提升用户服务体验，拓宽通信业务与产品的电子销售渠道，湖北移动现面向全社会公开招募电子渠道合作",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56481.html",
+   "status": "on"
+  },
   {
    "id": "56480",
    "prov": "henan",
@@ -320,16 +330,6 @@
    "date": "2026-12-14",
    "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56445.html",
-   "status": "on"
-  },
-  {
-   "id": "56443",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "湖北移动黄冈分公司2025年湖北无线网网络优化第一批工程基站电磁环境检测结果公开",
-   "date": "2026-12-14",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56443.html",
    "status": "on"
   },
   {
@@ -1895,10 +1895,10 @@
   {
    "section": "hubei",
    "name": "湖北",
-   "count": 1370,
-   "active": 1370,
+   "count": 1371,
+   "active": 1371,
    "removed": 0,
-   "updated": "2026-12-14 17:04"
+   "updated": "2026-12-18 01:50"
   },
   {
    "section": "hunan",
