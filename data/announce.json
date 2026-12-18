@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-18 18:08",
+ "updated": "2026-12-18 18:57",
  "count": 176,
  "items": [
+  {
+   "id": "56501",
+   "prov": "guangxi",
+   "prov_name": "广西",
+   "title": "2026年第52周割接业务公告",
+   "date": "2026-12-18",
+   "summary": "尊敬的客户： 为了给您提供更好的服务，我公司定于以下时间进行网络升级： 一、12月20日23:00至次日07:00进行支撑系统升级，在此期间将可能影响全区流量、",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56501.html",
+   "status": "on"
+  },
   {
    "id": "56500",
    "prov": "neimenggu",
@@ -500,16 +510,6 @@
    "date": "2026-12-09",
    "summary": "尊敬的客户： 您好！为给客户提供更优质的服务，我公司将于2026年12月10日00：00-07：00进行系统升级，升级期间，全省营业系统、10086系统业务办理",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56425.html",
-   "status": "on"
-  },
-  {
-   "id": "56400",
-   "prov": "guangxi",
-   "prov_name": "广西",
-   "title": "关于AI豆相关系统升级的公告",
-   "date": "2026-12-09",
-   "summary": "尊敬的中国移动客户： 为了给您提供更加优质的AI豆服务，中国移动计划于2026年12月15日23:00至12月16日07:00对AI豆相关系统进行升级。升级期间",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56400.html",
    "status": "on"
   },
   {
@@ -1919,10 +1919,10 @@
   {
    "section": "guangxi",
    "name": "广西",
-   "count": 1399,
-   "active": 1399,
+   "count": 1400,
+   "active": 1400,
    "removed": 0,
-   "updated": "2026-12-18 10:08"
+   "updated": "2026-12-18 18:57"
   },
   {
    "section": "hainan",
