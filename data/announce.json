@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-18 15:26",
+ "updated": "2026-12-18 16:31",
  "count": 176,
  "items": [
+  {
+   "id": "56485",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于部分资费停售的公告",
+   "date": "2026-12-18",
+   "summary": "尊敬的用户： 您好！ 为深入贯彻以人民为中心的发展思想，全面落实“客户至上”理 念，按照工业和信息化部关于“明白办，放心用”文件的相关要求， 湖南移动着力加强资",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56485.html",
+   "status": "on"
+  },
+  {
+   "id": "56484",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "中国移动包头分公司2026年部分自有房屋引商项目谈判结果公示",
+   "date": "2026-12-18",
+   "summary": "中国移动包头分公司2026年昆区等旗县分公司部分自有房屋引商项目于2026年12月16日14：40开始竞争性谈判，现将中选候选人公示如下： 标段名称 中选侯选人",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56484.html",
+   "status": "on"
+  },
   {
    "id": "56483",
    "prov": "neimenggu",
@@ -423,16 +443,6 @@
    "status": "on"
   },
   {
-   "id": "56430",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "关于AI豆相关系统升级的公告",
-   "date": "2026-12-11",
-   "summary": "尊敬的中国移动客户： 为了给您提供更加优质的AI豆服务，中国移动计划2026年12月15日23:00至12月16日07:00对AI豆相关系统进行升级。升级期间将",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56430.html",
-   "status": "on"
-  },
-  {
    "id": "56427",
    "prov": "tianjin",
    "prov_name": "天津",
@@ -470,16 +480,6 @@
    "date": "2026-12-10",
    "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月15日23:00至2026年12月16日7:00进行系统升级，期间将暂停（影响或部分影",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56404.html",
-   "status": "on"
-  },
-  {
-   "id": "56402",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "14岁以下未成年人个人信息处理规则",
-   "date": "2026-12-10",
-   "summary": "",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56402.html",
    "status": "on"
   },
   {
@@ -1083,6 +1083,16 @@
    "status": "on"
   },
   {
+   "id": "56486",
+   "prov": "zhejiang",
+   "prov_name": "浙江",
+   "title": "《中国移动浙江公司十四周岁以下未成年人个人信息处理规则》",
+   "date": "2026-10-12",
+   "summary": "重要提示：不满十四周岁未成年人（下称“儿童”）的全部个人信息均属于敏感个人信息，本规则粗体内容请监护人务必重点阅读；本规则为专项特别规则，与《中国移动通信集团浙",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/zj/index_571_571_detail_56486.html",
+   "status": "on"
+  },
+  {
    "id": "55962",
    "prov": "hebei",
    "prov_name": "河北",
@@ -1100,16 +1110,6 @@
    "date": "2026-10-12",
    "summary": "",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/zj/index_571_571_detail_54640.html",
-   "status": "on"
-  },
-  {
-   "id": "52044",
-   "prov": "zhejiang",
-   "prov_name": "浙江",
-   "title": "中国移动通信集团浙江有限公司个人信息处理规则",
-   "date": "2026-10-12",
-   "summary": "",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/zj/index_571_571_detail_52044.html",
    "status": "on"
   },
   {
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 106,
-   "active": 106,
+   "count": 107,
+   "active": 107,
    "removed": 0,
-   "updated": "2026-12-18 15:26"
+   "updated": "2026-12-18 16:31"
   },
   {
    "section": "liaoning",
@@ -1847,10 +1847,10 @@
   {
    "section": "zhejiang",
    "name": "浙江",
-   "count": 81,
-   "active": 81,
+   "count": 82,
+   "active": 82,
    "removed": 0,
-   "updated": "2026-11-24 16:29"
+   "updated": "2026-12-18 16:31"
   },
   {
    "section": "anhui",
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 82,
-   "active": 82,
+   "count": 83,
+   "active": 83,
    "removed": 0,
-   "updated": "2026-12-17 17:35"
+   "updated": "2026-12-18 16:31"
   },
   {
    "section": "guangdong",

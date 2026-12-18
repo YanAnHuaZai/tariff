@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17 17:35",
- "count": 82,
+ "updated": "2026-12-18 16:31",
+ "count": 83,
  "items": [
+  {
+   "id": "56485",
+   "title": "关于部分资费停售的公告",
+   "date": "2026-12-18",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56485.html",
+   "status": "on",
+   "first_seen": "2026-12-18 16:31",
+   "summary": "尊敬的用户： 您好！ 为深入贯彻以人民为中心的发展思想，全面落实“客户至上”理 念，按照工业和信息化部关于“明白办，放心用”文件的相关要求， 湖南移动着力加强资费营销的规范销售，改善用户服务体验，让群众 明白放心消费，现将对部分存量资费营销",
+   "content": "<p>尊敬的用户：</p>\n<p>您好！</p>\n<p style=\"background-image:initial;background-position:initial;background-size:initial;background-repeat:initial;background-attachment:initial;background-origin:initial;background-clip:initial\">为深入贯彻以人民为中心的发展思想，全面落实“客户至上”理</p>\n<p style=\"background-image:initial;background-position:initial;background-size:initial;background-repeat:initial;background-attachment:initial;background-origin:initial;background-clip:initial\">念，按照工业和信息化部关于“明白办，放心用”文件的相关要求，</p>\n<p style=\"background-image:initial;background-position:initial;background-size:initial;background-repeat:initial;background-attachment:initial;background-origin:initial;background-clip:initial\">湖南移动着力加强资费营销的规范销售，改善用户服务体验，让群众</p>\n<p style=\"background-image:initial;background-position:initial;background-size:initial;background-repeat:initial;background-attachment:initial;background-origin:initial;background-clip:initial\">明白放心消费，现将对部分存量资费营销案进行停售，停售时间2026年12月21日24时，停售资费明细详见附件：停售产品清单，停售后我司不再受理相关业务的新办和转入，停售处理不影响存量客户正常使用，后续如有恢复，详见资费公示。</p>\n<p style=\"background-image:initial;background-position:initial;background-size:initial;background-repeat:initial;background-attachment:initial;background-origin:initial;background-clip:initial\">如您有业务疑问，可致电 10086 客服热线咨询。由此给您带来的不便，敬请谅解，感谢您的理解与支持。 </p>\n<p style=\"background-image:initial;background-position:initial;background-size:initial;background-repeat:initial;background-attachment:initial;background-origin:initial;background-clip:initial\"><a href=\"https://www.10086.cn/uploadBaseDir/content/pdf/20261218/20261218152255735Udg.pdf\" target=\"_blank\" download=\"附件：停售产品清单.pdf\">附件：停售产品清单.pdf</a><br>\n</p>\n<p style=\"text-align:right\">中国移动通信集团湖南有限公司</p>\n<p style=\"text-align:right\">2026年12月18日</p>",
+   "attachments": [
+    {
+     "name": "附件：停售产品清单.pdf",
+     "url": "https://www.10086.cn/uploadBaseDir/content/pdf/20261218/20261218152255735Udg.pdf"
+    }
+   ]
+  },
   {
    "id": "56479",
    "title": "系统升级通知",
@@ -806,6 +822,6 @@
  ],
  "section": "hunan",
  "name": "湖南",
- "active": 82,
+ "active": 83,
  "removed": 0
 }
