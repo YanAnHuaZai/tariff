@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-18 17:42",
+ "updated": "2026-12-18 18:08",
  "count": 176,
  "items": [
+  {
+   "id": "56500",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "中国移动内蒙古有限公司巴彦淖尔分公司关于对后旗、杭后2个自控厅店招商项目-招商公告",
+   "date": "2026-12-18",
+   "summary": "中国移动内蒙古有限公司巴彦淖尔分公司关于对后旗、杭后2个自控厅店招商项目，进行招商。招商人为中国移动内蒙古有限公司巴彦淖尔市后旗、杭后分公司，项目已具备招商条件",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56500.html",
+   "status": "on"
+  },
+  {
+   "id": "56499",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "中国移动内蒙古公司关于部分产品停服下线的公告",
+   "date": "2026-12-18",
+   "summary": "尊敬的用户： 您好！ 因业务发展调整，2027年2月1日起，我公司部分产品将停止服务，已订购相关业务将自停服日统一终止，不再产生订购关系，不再产生相关费用。带来",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56499.html",
+   "status": "on"
+  },
   {
    "id": "56498",
    "prov": "guizhou",
@@ -323,16 +343,6 @@
    "status": "on"
   },
   {
-   "id": "56455",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "中国移动呼伦贝尔分公司2026年委托加盟店项目（第二期）谈判结果公示",
-   "date": "2026-12-14",
-   "summary": "中国移动呼伦贝尔分公司2026年委托加盟店项目（第二期），于2026年12月4日进行竞争性谈判，现将中选候选人公示如下： 序号 归属 房屋名称 中选候选人 1 ",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56455.html",
-   "status": "on"
-  },
-  {
    "id": "56454",
    "prov": "tianjin",
    "prov_name": "天津",
@@ -410,16 +420,6 @@
    "date": "2026-12-14",
    "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月14日23:00至12月15日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56439.html",
-   "status": "on"
-  },
-  {
-   "id": "56438",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "乌兰察布分公司部分自营厅引商入柜及自有产权房屋（第二批）二次招商",
-   "date": "2026-12-14",
-   "summary": "乌兰察布分公司部分自营厅引商入柜及自有产权房屋（第二批）二次招商于2026年12月14日8：30点至2026年12月17日8：30开始报名，于2026年12月2",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56438.html",
    "status": "on"
   },
   {
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 107,
-   "active": 107,
+   "count": 109,
+   "active": 109,
    "removed": 0,
-   "updated": "2026-12-18 16:31"
+   "updated": "2026-12-18 18:08"
   },
   {
    "section": "liaoning",
