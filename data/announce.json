@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-18 13:02",
+ "updated": "2026-12-18 15:26",
  "count": 176,
  "items": [
+  {
+   "id": "56483",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "中国移动包头分公司2026年部分自营厅引商项目谈判结果公示",
+   "date": "2026-12-18",
+   "summary": "中国移动包头分公司2026年昆区等旗县分公司部分自营厅引商项目于2026年12月15日14：40开始竞争性谈判，现将中选候选人公示如下： 标段名称 中选侯选人 ",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56483.html",
+   "status": "on"
+  },
   {
    "id": "56482",
    "prov": "guangxi",
@@ -420,16 +430,6 @@
    "date": "2026-12-11",
    "summary": "尊敬的中国移动客户： 为了给您提供更加优质的AI豆服务，中国移动计划2026年12月15日23:00至12月16日07:00对AI豆相关系统进行升级。升级期间将",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56430.html",
-   "status": "on"
-  },
-  {
-   "id": "56429",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "中国移动内蒙古公司呼和浩特分公司2026年海东路营业厅合作运营项目竞谈引入公告",
-   "date": "2026-12-11",
-   "summary": "根据区公司《关于修订中国移动通信集团内蒙古有限公司营业厅终端特许经营管理办法》（市场（品牌）通〔2026〕48号）相关文件规定，为推进营业厅市场化运营转型，搭建",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56429.html",
    "status": "on"
   },
   {
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 105,
-   "active": 105,
+   "count": 106,
+   "active": 106,
    "removed": 0,
-   "updated": "2026-12-17 17:35"
+   "updated": "2026-12-18 15:26"
   },
   {
    "section": "liaoning",
