@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-18 09:22",
+ "updated": "2026-12-18 10:08",
  "count": 176,
  "items": [
+  {
+   "id": "56482",
+   "prov": "guangxi",
+   "prov_name": "广西",
+   "title": " 2026年中国移动广西公司市场及政企领域优秀合作伙伴评比结果公示",
+   "date": "2026-12-18",
+   "summary": "根据中国移动广西公司《关于开展2026年市场及政企领域年度优秀合作伙伴评选工作的通知》（桂移市〔2026〕710号），现已完成相应评比工作，现将评比结果公示如下",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56482.html",
+   "status": "on"
+  },
   {
    "id": "56481",
    "prov": "hubei",
@@ -510,16 +520,6 @@
    "date": "2026-12-08",
    "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月11日、16日、18日、23日、25日、30日每日00:00至05:00对集中化彩铃系",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56369.html",
-   "status": "on"
-  },
-  {
-   "id": "56401",
-   "prov": "guangxi",
-   "prov_name": "广西",
-   "title": "2026年12月割接业务公告",
-   "date": "2026-12-07",
-   "summary": "尊敬的客户： 为了给您提供更好的服务，我公司定于以下时间进行系统升级，在此期间业务影响如下。 一、2026年12月9日23:00至次日07:00，在此期间将可能",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56401.html",
    "status": "on"
   },
   {
@@ -1919,10 +1919,10 @@
   {
    "section": "guangxi",
    "name": "广西",
-   "count": 1398,
-   "active": 1398,
+   "count": 1399,
+   "active": 1399,
    "removed": 0,
-   "updated": "2026-12-16 19:04"
+   "updated": "2026-12-18 10:08"
   },
   {
    "section": "hainan",
