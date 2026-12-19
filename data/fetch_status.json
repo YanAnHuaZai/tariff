@@ -3,13 +3,16 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-19 10:36:21",
-   "changed": false,
-   "add": 0,
-   "del": 0,
+   "fetch": "2026-12-19 12:48:00",
+   "changed": true,
+   "add": 3,
+   "del": 7,
    "mod": 0,
-   "rst": 1,
-   "samples": []
+   "rst": 4,
+   "samples": [
+    "福建：移动高清24个月",
+    "福建：绂忓皬鍙?10GB娴侀噺鏈堝寘"
+   ]
   },
   {
    "key": "unicom",
@@ -43,7 +46,7 @@
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-19 10:15:09",
+   "fetch": "2026-12-19 12:29:09",
    "changed": false,
    "add": 0,
    "del": 0,
