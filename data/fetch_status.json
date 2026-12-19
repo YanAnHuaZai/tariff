@@ -3,14 +3,14 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-19 16:49:03",
-   "changed": false,
-   "add": 58,
+   "fetch": "2026-12-19 18:25:07",
+   "changed": true,
+   "add": 0,
    "del": 0,
-   "mod": 0,
-   "rst": 0,
+   "mod": 1,
+   "rst": 1,
    "samples": [
-    "山东：校园宽带优惠（10元）"
+    "广东：口语易ST"
    ]
   },
   {
@@ -43,7 +43,7 @@
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-19 16:25:21",
+   "fetch": "2026-12-19 18:18:53",
    "changed": false,
    "add": 0,
    "del": 0,
