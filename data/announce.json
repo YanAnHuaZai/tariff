@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-20 22:47",
+ "updated": "2026-12-21 00:23",
  "count": 176,
  "items": [
+  {
+   "id": "56502",
+   "prov": "shanghai",
+   "prov_name": "上海",
+   "title": "业务系统升级公告",
+   "date": "2026-12-21",
+   "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月21日23:00至12月22日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56502.html",
+   "status": "on"
+  },
   {
    "id": "56501",
    "prov": "guangxi",
@@ -750,16 +760,6 @@
    "date": "2026-11-30",
    "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月28日24时起，我司12580部分产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56304.html",
-   "status": "on"
-  },
-  {
-   "id": "56303",
-   "prov": "shanghai",
-   "prov_name": "上海",
-   "title": "业务下线公告（2026年11月第二批）",
-   "date": "2026-11-30",
-   "summary": "尊敬的用户： 感谢您长期以来对我们服务的支持与使用。因业务运营策略调整，部分产品将于2026年12月31日24：00正式下线并停止相关服务，具体下线产品清单详见",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56303.html",
    "status": "on"
   },
   {
@@ -1831,10 +1831,10 @@
   {
    "section": "shanghai",
    "name": "上海",
-   "count": 207,
-   "active": 207,
+   "count": 208,
+   "active": 208,
    "removed": 0,
-   "updated": "2026-12-16 01:13"
+   "updated": "2026-12-21 00:23"
   },
   {
    "section": "jiangsu",

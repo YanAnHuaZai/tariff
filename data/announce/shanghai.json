@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-16 01:13",
- "count": 207,
+ "updated": "2026-12-21 00:23",
+ "count": 208,
  "items": [
+  {
+   "id": "56502",
+   "title": "业务系统升级公告",
+   "date": "2026-12-21",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56502.html",
+   "status": "on",
+   "first_seen": "2026-12-21 00:23",
+   "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月21日23:00至12月22日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停业务查询、办理、充值及各类提醒等服务，但不影响正常通信。由此给您带来的不便，我们",
+   "content": "<p>尊敬的客户：</p>\n<p>&nbsp; &nbsp; &nbsp;&nbsp;您好，为进一步提升客户服务质量，我公司计划于<a date=\"1797814800000\" style=\"color:inherit\">2026年12月21日</a>23:00至12月22日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停业务查询、办理、充值及各类提醒等服务，但不影响正常通信。由此给您带来的不便，我们深表歉意，敬请谅解。</p>\n<p>&nbsp; &nbsp; &nbsp; 特此通知。</p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p style=\"text-align:right\">中国移动通信集团上海有限公司</p>\n<p style=\"text-align:right\"><a date=\"1750208400000\" style=\"color:inherit\">&nbsp;</a><a date=\"1774227600000\" style=\"color:inherit\">2026年12月21日</a></p>",
+   "attachments": []
+  },
   {
    "id": "56467",
    "title": "业务系统升级公告",
@@ -1776,6 +1787,6 @@
  ],
  "section": "shanghai",
  "name": "上海",
- "active": 207,
+ "active": 208,
  "removed": 0
 }
