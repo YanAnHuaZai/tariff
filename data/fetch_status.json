@@ -3,8 +3,8 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-20 00:42:43",
-   "changed": true,
+   "fetch": "2026-12-20 02:59:30",
+   "changed": false,
    "add": 0,
    "del": 5,
    "mod": 0,
@@ -32,14 +32,15 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-19 23:28:36",
-   "changed": false,
+   "fetch": "2026-12-20 02:43:14",
+   "changed": true,
    "add": 0,
-   "del": 2,
+   "del": 4,
    "mod": 0,
    "rst": 0,
    "samples": [
-    "浙江：爱心语音包"
+    "辽宁：2016融合固话套餐低消5元-NGN",
+    "陕西：固话加装包-10元包200元"
    ]
   },
   {
