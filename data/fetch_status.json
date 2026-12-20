@@ -29,8 +29,8 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-20 16:23:14",
-   "changed": true,
+   "fetch": "2026-12-20 18:23:59",
+   "changed": false,
    "add": 0,
    "del": 4,
    "mod": 0,
