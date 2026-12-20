@@ -18,7 +18,7 @@
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-20 11:11:10",
+   "fetch": "2026-12-20 07:28:56",
    "changed": false,
    "add": 2,
    "del": 2,
@@ -32,7 +32,7 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-20 10:40:58",
+   "fetch": "2026-12-20 07:20:23",
    "changed": false,
    "add": 0,
    "del": 4,
