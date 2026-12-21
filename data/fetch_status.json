@@ -3,18 +3,21 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-20 20:57:07",
-   "changed": false,
+   "fetch": "2026-12-20 23:47:43",
+   "changed": true,
    "add": 0,
-   "del": 0,
+   "del": 40,
    "mod": 0,
-   "rst": 4,
-   "samples": []
+   "rst": 0,
+   "samples": [
+    "重庆：大会员优惠12个月",
+    "广西：智谱清言AI会员（广西）-12个月合约"
+   ]
   },
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-20 20:45:17",
+   "fetch": "2026-12-20 23:05:23",
    "changed": false,
    "add": 225,
    "del": 225,
@@ -29,7 +32,7 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-20 20:07:20",
+   "fetch": "2026-12-20 22:59:08",
    "changed": false,
    "add": 0,
    "del": 4,
