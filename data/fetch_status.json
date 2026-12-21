@@ -3,8 +3,8 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-21 19:13:48",
-   "changed": true,
+   "fetch": "2026-12-21 21:03:25",
+   "changed": false,
    "add": 0,
    "del": 89,
    "mod": 0,
@@ -17,8 +17,8 @@
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-21 17:50:40",
-   "changed": true,
+   "fetch": "2026-12-21 20:59:34",
+   "changed": false,
    "add": 17,
    "del": 17,
    "mod": 0,
@@ -32,8 +32,8 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-21 18:03:33",
-   "changed": true,
+   "fetch": "2026-12-21 20:51:10",
+   "changed": false,
    "add": 0,
    "del": 40,
    "mod": 0,
