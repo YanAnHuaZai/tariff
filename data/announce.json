@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-21 08:07",
+ "updated": "2026-12-21 10:12",
  "count": 176,
  "items": [
+  {
+   "id": "56503",
+   "prov": "hainan",
+   "prov_name": "海南",
+   "title": "关于12580惠到家乐享版（15元包月）业务下线的公告",
+   "date": "2026-12-21",
+   "summary": "尊敬的客户： 您好！因业务优化调整，自2027年1月20日24时起，12580惠到家乐享版（15元包月）业务将下线并停止提供服务，已订购该业务的用户，将为您自动",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56503.html",
+   "status": "on"
+  },
   {
    "id": "56502",
    "prov": "shanghai",
@@ -650,16 +660,6 @@
    "date": "2026-12-02",
    "summary": "依据《关于转发通信基站环境保护工作备忘录的通知》（豫环文【2018】72号）规定。2024至2026年，河南移动安阳、鹤壁、济源、焦作、开封、洛阳、漯河、南阳、",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/ha/index_371_371_detail_56342.html",
-   "status": "on"
-  },
-  {
-   "id": "56378",
-   "prov": "hainan",
-   "prov_name": "海南",
-   "title": "咪咕视频等产品下线公告",
-   "date": "2026-12-01",
-   "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月31日24时起，我司咪咕视频等产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件清单",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56378.html",
    "status": "on"
   },
   {
@@ -1927,10 +1927,10 @@
   {
    "section": "hainan",
    "name": "海南",
-   "count": 647,
-   "active": 647,
+   "count": 648,
+   "active": 648,
    "removed": 0,
-   "updated": "2026-12-17 10:39"
+   "updated": "2026-12-21 10:12"
   },
   {
    "section": "chongqing",
