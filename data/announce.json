@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-22 11:37",
+ "updated": "2026-12-22 12:23",
  "count": 176,
  "items": [
+  {
+   "id": "56519",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "乌市分公司2026年新城营业厅引商入柜引入项目结果公示",
+   "date": "2026-12-22",
+   "summary": "乌市分公司2026年新城营业厅引商入柜引入项目于2026年12月21日10：00点开始竞争性谈判，现将中选候选人公示如下： 标段：新城营业厅 中选候选人：兴安盟",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56519.html",
+   "status": "on"
+  },
   {
    "id": "56518",
    "prov": "hunan",
@@ -310,16 +320,6 @@
    "date": "2026-12-17",
    "summary": "中国移动通信集团内蒙古有限公司乌兰察布分公司部分自营厅引商入柜及自有产权房屋（第二批）招商于2026年12月10日10：00分开标,已按招商文件规定的评选方法及",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56476.html",
-   "status": "on"
-  },
-  {
-   "id": "56475",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "乌市分公司关于2026年新城营业厅引商入柜引入项目的公告",
-   "date": "2026-12-17",
-   "summary": "一、货物名称、数量及主要技术参数： 引商入柜名称 房屋地址 整体面积（平方米） 引入面积 （平方米) 引入数量 （家） 终端合约销量 子任务量 5G终端合约量 ",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56475.html",
    "status": "on"
   },
   {
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 109,
-   "active": 109,
+   "count": 110,
+   "active": 110,
    "removed": 0,
-   "updated": "2026-12-18 18:08"
+   "updated": "2026-12-22 12:23"
   },
   {
    "section": "liaoning",
