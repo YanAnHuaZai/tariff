@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-22 13:46",
+ "updated": "2026-12-22 16:05",
  "count": 176,
  "items": [
+  {
+   "id": "56520",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "湖南移动合作电子渠道招募公告",
+   "date": "2026-12-22",
+   "summary": "我公司为方便用户办理通信业务,购买通信产品，提高服务水平，特组织湖南移动合作电子渠道招募工作，有关事项公告如下： 一、招商项目 与合作商签署代理协议，合作商在授",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56520.html",
+   "status": "on"
+  },
   {
    "id": "56519",
    "prov": "neimenggu",
@@ -490,16 +500,6 @@
    "date": "2026-12-14",
    "summary": "尊敬的客户： 您好！ 感谢您长期以来对天津移动的信任与支持！为落实工业和信息化部关于加快2G、3G网络退网升级的工作部署，目前天津移动已实现4G、5G高速网络广",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56454.html",
-   "status": "on"
-  },
-  {
-   "id": "56451",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "湖南移动关于个人手机号码补卡规则说明",
-   "date": "2026-12-14",
-   "summary": "尊敬的客户： 为便于业务办理，现将我公司个人手机号码补卡规则说明如下： 一、业务介绍 SIM卡补卡是指原SIM卡丢失或损坏等原因申请补办SIM卡，并继承原号码相",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56451.html",
    "status": "on"
   },
   {
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 85,
-   "active": 85,
+   "count": 86,
+   "active": 86,
    "removed": 0,
-   "updated": "2026-12-21 15:11"
+   "updated": "2026-12-22 16:05"
   },
   {
    "section": "guangdong",
