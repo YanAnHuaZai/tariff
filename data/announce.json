@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-22 22:04",
+ "updated": "2026-12-23 00:17",
  "count": 176,
  "items": [
+  {
+   "id": "56522",
+   "prov": "shanghai",
+   "prov_name": "上海",
+   "title": "业务系统升级公告",
+   "date": "2026-12-23",
+   "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月23日23:00至12月24日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56522.html",
+   "status": "on"
+  },
+  {
+   "id": "56521",
+   "prov": "tianjin",
+   "prov_name": "天津",
+   "title": "关于天津移动系统升级的公告",
+   "date": "2026-12-22",
+   "summary": "尊敬的客户： 您好！ 为向您提供更优质的通信服务，我公司将于2026年12月22日23:00-次日7:00进行系统升级，期间可能会影响电子渠道等各类业务的查询和",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56521.html",
+   "status": "on"
+  },
   {
    "id": "56520",
    "prov": "hunan",
@@ -673,16 +693,6 @@
    "status": "on"
   },
   {
-   "id": "56327",
-   "prov": "shanghai",
-   "prov_name": "上海",
-   "title": "特服号码割接公告",
-   "date": "2026-12-01",
-   "summary": "尊敬的客户： 2026年12月4日00:00至06:00，上海移动为进一步提升语音网络能力与服务质量，将对网间紧急特服（110）话务路由进行优化。期间部分网间通",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56327.html",
-   "status": "on"
-  },
-  {
    "id": "56323",
    "prov": "shanxi",
    "prov_name": "山西",
@@ -780,16 +790,6 @@
    "date": "2026-11-30",
    "summary": "尊敬的中国移动客户： 由衷感谢您一直以来的关注与支持！ 因业务调整，我公司将于2026年12月31日0时起停止19元福小号基础包（虚拟号）业务的服务。系统将自动",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56300.html",
-   "status": "on"
-  },
-  {
-   "id": "56299",
-   "prov": "tianjin",
-   "prov_name": "天津",
-   "title": "关于部分增值业务资费下线的公告",
-   "date": "2026-11-27",
-   "summary": "尊敬的客户： 您好！ 为进一步优化业务服务，咪咕视讯、咪咕阅读、移动云电脑、PLUS会员、12580惠出行、G3视讯等4738个产品包将于2026年12月27日",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56299.html",
    "status": "on"
   },
   {
@@ -1775,10 +1775,10 @@
   {
    "section": "tianjin",
    "name": "天津",
-   "count": 53,
-   "active": 53,
+   "count": 54,
+   "active": 54,
    "removed": 0,
-   "updated": "2026-12-15 23:08"
+   "updated": "2026-12-23 00:17"
   },
   {
    "section": "hebei",
@@ -1831,10 +1831,10 @@
   {
    "section": "shanghai",
    "name": "上海",
-   "count": 208,
-   "active": 208,
+   "count": 209,
+   "active": 209,
    "removed": 0,
-   "updated": "2026-12-21 01:03"
+   "updated": "2026-12-23 00:17"
   },
   {
    "section": "jiangsu",
