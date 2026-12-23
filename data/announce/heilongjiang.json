@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-21 15:11",
- "count": 128,
+ "updated": "2026-12-23 15:25",
+ "count": 129,
  "items": [
+  {
+   "id": "56529",
+   "title": "关于对移动高清9款资费停止服务的公告",
+   "date": "2026-12-23",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56529.html",
+   "status": "on",
+   "first_seen": "2026-12-23 15:24",
+   "summary": "尊敬的客户： 您好！ 由于公司内业务调整，移动高清9款资费产品将于2026年12月31日24:00正式下线，下线后将停止相关服务。业务下线后，不再收取任何功能费用，并自动为您解除业务订购关系，无需您额外操作。如有疑问您可拨打客服热线1008",
+   "content": "<p style=\"text-align:left\">尊敬的客户：</p>\n<p style=\"text-align:left\">&nbsp; &nbsp; &nbsp; &nbsp;您好！</p>\n<p style=\"text-align:left\">&nbsp; &nbsp; &nbsp; &nbsp;由于公司内业务调整，移动高清9款资费产品将于2026年12月31日24:00正式下线，下线后将停止相关服务。业务下线后，不再收取任何功能费用，并自动为您解除业务订购关系，无需您额外操作。如有疑问您可拨打客服热线10086咨询处理。</p>\n<p style=\"text-align:left\">&nbsp; &nbsp; &nbsp; &nbsp;给您带来不便敬请谅解，感谢您对中国移动的理解和支持，特此公告!</p>\n<p style=\"text-align:left\"><br>\n</p>\n<p style=\"text-align:left\">&nbsp; &nbsp; &nbsp; &nbsp;附件：<a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261223/202612231458275881Z1.xlsx\" target=\"_blank\" download=\"待停止服务资费产品清单（公告）.xlsx\">待停止服务资费产品清单（公告）.xlsx</a></p>\n<p style=\"text-align:justify\">&nbsp;</p>\n<p style=\"text-align:right\">中国移动通信集团黑龙江有限公司</p>\n<p style=\"text-align:right\">2026年12月23日</p>\n<br>",
+   "attachments": [
+    {
+     "name": "待停止服务资费产品清单（公告）.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261223/202612231458275881Z1.xlsx"
+    }
+   ]
+  },
   {
    "id": "56516",
    "title": "关于黑龙江移动系统升级优化的公告（2026-12）",
@@ -1182,6 +1198,6 @@
  ],
  "section": "heilongjiang",
  "name": "黑龙江",
- "active": 128,
+ "active": 129,
  "removed": 0
 }

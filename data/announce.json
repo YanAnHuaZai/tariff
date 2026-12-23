@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-23 14:39",
+ "updated": "2026-12-23 15:25",
  "count": 176,
  "items": [
+  {
+   "id": "56529",
+   "prov": "heilongjiang",
+   "prov_name": "黑龙江",
+   "title": "关于对移动高清9款资费停止服务的公告",
+   "date": "2026-12-23",
+   "summary": "尊敬的客户： 您好！ 由于公司内业务调整，移动高清9款资费产品将于2026年12月31日24:00正式下线，下线后将停止相关服务。业务下线后，不再收取任何功能费",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56529.html",
+   "status": "on"
+  },
   {
    "id": "56528",
    "prov": "hunan",
@@ -580,16 +590,6 @@
    "date": "2026-12-10",
    "summary": "尊敬的用户： 感谢您长期以来的使用与支持。因权益方调整，天猫商城优惠 券权益包合作终止，该产品将于2027年1月31日24:00停止相关服务。如有疑问，可咨询客",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56405.html",
-   "status": "on"
-  },
-  {
-   "id": "56404",
-   "prov": "heilongjiang",
-   "prov_name": "黑龙江",
-   "title": "关于黑龙江移动系统升级优化的公告（2026-12）",
-   "date": "2026-12-10",
-   "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月15日23:00至2026年12月16日7:00进行系统升级，期间将暂停（影响或部分影",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56404.html",
    "status": "on"
   },
   {
@@ -1823,10 +1823,10 @@
   {
    "section": "heilongjiang",
    "name": "黑龙江",
-   "count": 128,
-   "active": 128,
+   "count": 129,
+   "active": 129,
    "removed": 0,
-   "updated": "2026-12-21 15:11"
+   "updated": "2026-12-23 15:25"
   },
   {
    "section": "shanghai",
