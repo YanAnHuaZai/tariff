@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-18 17:42",
- "count": 4369,
+ "updated": "2026-12-23 19:12",
+ "count": 4371,
  "items": [
+  {
+   "id": "56533",
+   "title": "关于部分套餐升级的公告",
+   "date": "2026-12-22",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56533.html",
+   "status": "on",
+   "first_seen": "2026-12-23 19:12",
+   "summary": "尊敬的客户： 为给您提供更优质的服务，我公司将于2027年1月1日对部分套餐内容进行优化升级： 1、涉及产品：涉及套餐共计16款，详细套餐见附件。 2、服务调整：自2027年1月起对部分套餐套内流量进行翻倍，升级为达量限速套餐。 3、涉及范",
+   "content": "尊敬的客户：<br>\n<p>　　为给您提供更优质的服务，我公司将于2027年1月1日对部分套餐内容进行优化升级：<br>\n　　1、涉及产品：涉及套餐共计16款，详细套餐见附件。<br>\n　　2、服务调整：自2027年1月起对部分套餐套内流量进行翻倍，升级为达量限速套餐。<br>\n　　3、涉及范围：订购16款套餐的全量用户。<br>\n　　感谢您的支持!给您带来不便，敬请谅解！<br>\n　　特此公告。</p>\n<p>　　<a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261223/20261223090733786ANR.xlsx\" target=\"_blank\" download=\"套餐明细.xlsx\">套餐明细.xlsx</a></p>\n<p><a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261218/20261218165554687g12.xlsx\" target=\"_blank\" download=\"\"></a></p>\n<p style=\"text-align:right\">中国移动通信集团江苏有限公司</p>\n<div>2026年12月22日</div>",
+   "attachments": [
+    {
+     "name": "套餐明细.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261223/20261223090733786ANR.xlsx"
+    },
+    {
+     "name": "20261218165554687g12.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261218/20261218165554687g12.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "56532",
+   "title": "关于任我选（公交版）产品升级调整的公告",
+   "date": "2026-12-22",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56532.html",
+   "status": "on",
+   "first_seen": "2026-12-23 19:12",
+   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2027年1月1日对任我选（公交版）会员进行优化升级： 1、原任我选（公交版）会员将升级更名为“任我选会员5元”（具体可领取权益以实际页面展示为准）。 2、会员领取权益的方式进行优化升级，客",
+   "content": "尊敬的客户：<br>\n<p>　　为给客户提供更优质的服务，我公司将于2027年1月1日对任我选（公交版）会员进行优化升级：<br>\n　　1、原任我选（公交版）会员将升级更名为“任我选会员5元”（具体可领取权益以实际页面展示为准）。<br>\n　　2、会员领取权益的方式进行优化升级，客户可按月享有专属权益获取资格，权益获取方式包括领取/兑换/加赠/换购等，具体以页面实际展示为准。<br>\n　　3、本次调整不影响客户已订购任我选会员产品的权益内容和使用方式。<br>\n　　感谢您的支持！给您带来不便，敬请谅解！<br>\n　　特此公告。</p>\n<p><a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261218/20261218165554687g12.xlsx\" target=\"_blank\" download=\"限时优惠-结束.xlsx\"></a></p>\n<p style=\"text-align:right\">中国移动通信集团江苏有限公司</p>\n<div>2026年12月22日</div>",
+   "attachments": [
+    {
+     "name": "20261218165554687g12.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261218/20261218165554687g12.xlsx"
+    }
+   ]
+  },
   {
    "id": "56497",
    "title": "关于部分限时优惠不再延期的公告",
@@ -35246,6 +35282,6 @@
  ],
  "section": "jiangsu",
  "name": "江苏",
- "active": 4369,
+ "active": 4371,
  "removed": 0
 }

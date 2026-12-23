@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-23 18:11",
+ "updated": "2026-12-23 19:12",
  "count": 176,
  "items": [
+  {
+   "id": "56534",
+   "prov": "heilongjiang",
+   "prov_name": "黑龙江",
+   "title": "关于对移动高清14款资费停止服务的公告",
+   "date": "2026-12-23",
+   "summary": "尊敬的客户： 您好！ 由于公司内业务调整，移动高清14款资费产品将于2026年12月31日24:00正式下线，下线后将停止相关服务。业务下线后，不再收取任何功能",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56534.html",
+   "status": "on"
+  },
   {
    "id": "56531",
    "prov": "guangxi",
@@ -90,6 +100,26 @@
    "date": "2026-12-23",
    "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月23日23:00至12月24日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56522.html",
+   "status": "on"
+  },
+  {
+   "id": "56533",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于部分套餐升级的公告",
+   "date": "2026-12-22",
+   "summary": "尊敬的客户： 为给您提供更优质的服务，我公司将于2027年1月1日对部分套餐内容进行优化升级： 1、涉及产品：涉及套餐共计16款，详细套餐见附件。 2、服务调整",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56533.html",
+   "status": "on"
+  },
+  {
+   "id": "56532",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于任我选（公交版）产品升级调整的公告",
+   "date": "2026-12-22",
+   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2027年1月1日对任我选（公交版）会员进行优化升级： 1、原任我选（公交版）会员将升级更名为“任我选会员5元",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56532.html",
    "status": "on"
   },
   {
@@ -323,26 +353,6 @@
    "status": "on"
   },
   {
-   "id": "56490",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年12月25日系统升级公告",
-   "date": "2026-12-18",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月23日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、手机上网、互联",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56490.html",
-   "status": "on"
-  },
-  {
-   "id": "56489",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年12月24日系统升级公告",
-   "date": "2026-12-18",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月24日0:00至6:00进行相关网络调整工作，届时可能会影响苏州地区移动用户的语音、手机上网业",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56489.html",
-   "status": "on"
-  },
-  {
    "id": "56485",
    "prov": "hunan",
    "prov_name": "湖南",
@@ -570,16 +580,6 @@
    "date": "2026-12-14",
    "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月14日23:00至12月15日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56439.html",
-   "status": "on"
-  },
-  {
-   "id": "56437",
-   "prov": "heilongjiang",
-   "prov_name": "黑龙江",
-   "title": "关于黑龙江移动系统升级优化的公告（2026-12）",
-   "date": "2026-12-14",
-   "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月16日、18日、22日、24日每日0点至5点进行设备升级，期间将影响全省部分固网IMS",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56437.html",
    "status": "on"
   },
   {
@@ -1823,10 +1823,10 @@
   {
    "section": "heilongjiang",
    "name": "黑龙江",
-   "count": 129,
-   "active": 129,
+   "count": 130,
+   "active": 130,
    "removed": 0,
-   "updated": "2026-12-23 15:25"
+   "updated": "2026-12-23 19:12"
   },
   {
    "section": "shanghai",
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4369,
-   "active": 4369,
+   "count": 4371,
+   "active": 4371,
    "removed": 0,
-   "updated": "2026-12-18 17:42"
+   "updated": "2026-12-23 19:12"
   },
   {
    "section": "zhejiang",
