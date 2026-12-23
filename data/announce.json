@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-23 10:56",
+ "updated": "2026-12-23 13:14",
  "count": 176,
  "items": [
+  {
+   "id": "56526",
+   "prov": "fujian",
+   "prov_name": "福建",
+   "title": "关于省内七档产品下线的公告",
+   "date": "2026-12-23",
+   "summary": "尊敬的客户您好: 因业务调整，我公司将于2027年2月1日0时起停止“惠生活lite会员、听书权益包、音乐权益包”等七项业务的服务，具体业务点击查看。系统将自动",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56526.html",
+   "status": "on"
+  },
   {
    "id": "56525",
    "prov": "hubei",
@@ -830,16 +840,6 @@
    "date": "2026-11-26",
    "summary": "尊敬的客户: 为了给您提供更优质、更丰富的体验，算力豆系列产品将逐步向MobileAI系列产品迁移。2026年11月26日起，停止算力豆系列产品销售。2027年",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56281.html",
-   "status": "on"
-  },
-  {
-   "id": "56216",
-   "prov": "fujian",
-   "prov_name": "福建",
-   "title": "公众WLAN业务下线公告",
-   "date": "2026-11-26",
-   "summary": "尊敬的用户，您好！因业务发展调整，2026年12月31日24时起福建省内中国移动CMCC、CMCC-WEB、CMCC-FJ、CMCC-EDU网络将停止服务，已订",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56216.html",
    "status": "on"
   },
   {
@@ -1863,10 +1863,10 @@
   {
    "section": "fujian",
    "name": "福建",
-   "count": 71,
-   "active": 71,
+   "count": 72,
+   "active": 72,
    "removed": 0,
-   "updated": "2026-12-14 17:04"
+   "updated": "2026-12-23 13:14"
   },
   {
    "section": "jiangxi",

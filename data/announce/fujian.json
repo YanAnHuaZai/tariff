@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14 17:04",
- "count": 71,
+ "updated": "2026-12-23 13:14",
+ "count": 72,
  "items": [
+  {
+   "id": "56526",
+   "title": "关于省内七档产品下线的公告",
+   "date": "2026-12-23",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56526.html",
+   "status": "on",
+   "first_seen": "2026-12-23 13:14",
+   "summary": "尊敬的客户您好: 因业务调整，我公司将于2027年2月1日0时起停止“惠生活lite会员、听书权益包、音乐权益包”等七项业务的服务，具体业务点击查看。系统将自动为已订购以上七项业务的客户进行退订，退订后不再继续扣除功能费，退订无需您做任何操",
+   "content": "<p>&nbsp;尊敬的客户您好:<br>\n&nbsp; &nbsp; &nbsp; &nbsp;因业务调整，我公司将于2027年2月1日0时起停止“惠生活lite会员、听书权益包、音乐权益包”等七项业务的服务，具体业务<u><a href=\"https://docs.qq.com/sheet/DVnVkWHZheHFNeHBP?tab=BB08J2\" target=\"_blank\">点击查看</a></u>。系统将自动为已订购以上七项业务的客户进行退订，退订后不再继续扣除功能费，退订无需您做任何操作。如有不便，敬请谅解，感谢您的理解与支持。<br>\n</p>\n<p><a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261222/20261222151807539p7F.xlsx\" target=\"_blank\" download=\"\"></a></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;中国移动通信集团福建有限公司<br>\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;2026年12月23日</p>",
+   "attachments": [
+    {
+     "name": "20261222151807539p7F.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261222/20261222151807539p7F.xlsx"
+    }
+   ]
+  },
   {
    "id": "55190",
    "title": "通 告",
@@ -691,6 +707,6 @@
  ],
  "section": "fujian",
  "name": "福建",
- "active": 71,
+ "active": 72,
  "removed": 0
 }
