@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-23 08:45",
+ "updated": "2026-12-23 10:56",
  "count": 176,
  "items": [
+  {
+   "id": "56525",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "关于“IPTV-游戏风云”频道停止服务的通知",
+   "date": "2026-12-23",
+   "summary": "尊敬的中国移动湖北公司客户： 由于业务调整，《IPTV-游戏风云》频道将于2027年1月5日0时起停止提供服务，届时产品自动取消，给您带来不便敬请谅解。产品停止",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56525.html",
+   "status": "on"
+  },
+  {
+   "id": "56524",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "阿尔山市分公司2026年3家委托加盟店引入项目结果公示",
+   "date": "2026-12-23",
+   "summary": "阿尔山市分公司2026年3家委托加盟店引入项目于2026年10月13日10：30点开始竞争性谈判，现将中选候选人公示如下： 标段：明水委托加盟店 中选候选人：阿",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56524.html",
+   "status": "on"
+  },
+  {
+   "id": "56523",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "2026年湖北移动电子渠道合作招募公告",
+   "date": "2026-12-23",
+   "summary": "【携手共创数字未来，诚邀您加入湖北移动互联网合作新篇章！】 为进一步提升用户服务体验，拓宽通信业务与产品的电子销售渠道，湖北移动现面向全社会公开招募电子渠道合作",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56523.html",
+   "status": "on"
+  },
   {
    "id": "56522",
    "prov": "shanghai",
@@ -140,26 +170,6 @@
    "date": "2026-12-21",
    "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年12月7日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56509.html",
-   "status": "on"
-  },
-  {
-   "id": "56508",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "湖北移动十堰分公司2025年中国移动5G网络湖北700MHz无线网基站设备安装二阶段工程_十堰分公司基站电磁环境检测结果公开",
-   "date": "2026-12-21",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年12月7日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56508.html",
-   "status": "on"
-  },
-  {
-   "id": "56507",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "湖北移动十堰分公司2025年中国移动5G网络湖北700MHz无线网基站设备安装一阶段工程_十堰分公司基站电磁环境检测结果公开",
-   "date": "2026-12-21",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年12月7日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56507.html",
    "status": "on"
   },
   {
@@ -340,16 +350,6 @@
    "date": "2026-12-17",
    "summary": "为提升服务水平，我公司将于2026年12月21日23:00至12月22日7:00期间对业务系统进行升级。届时，营业厅、银行代收、短信营业厅、网上营业厅、中国移动",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56479.html",
-   "status": "on"
-  },
-  {
-   "id": "56476",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "中国移动通信集团内蒙古有限公司乌兰察布分公司部分自营厅引商入柜及自有产权房屋招商（第二批）成交候选人公示",
-   "date": "2026-12-17",
-   "summary": "中国移动通信集团内蒙古有限公司乌兰察布分公司部分自营厅引商入柜及自有产权房屋（第二批）招商于2026年12月10日10：00分开标,已按招商文件规定的评选方法及",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56476.html",
    "status": "on"
   },
   {
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 110,
-   "active": 110,
+   "count": 111,
+   "active": 111,
    "removed": 0,
-   "updated": "2026-12-22 12:23"
+   "updated": "2026-12-23 10:56"
   },
   {
    "section": "liaoning",
@@ -1895,10 +1895,10 @@
   {
    "section": "hubei",
    "name": "湖北",
-   "count": 1379,
-   "active": 1379,
+   "count": 1381,
+   "active": 1381,
    "removed": 0,
-   "updated": "2026-12-21 11:09"
+   "updated": "2026-12-23 10:56"
   },
   {
    "section": "hunan",
