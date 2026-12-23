@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-22 16:05",
- "count": 86,
+ "updated": "2026-12-23 14:39",
+ "count": 87,
  "items": [
+  {
+   "id": "56528",
+   "title": "湖南移动2026年各区域监测情况汇总表",
+   "date": "2026-12-23",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56528.html",
+   "status": "on",
+   "first_seen": "2026-12-23 14:39",
+   "summary": "",
+   "content": "<img src=\"https://www.10086.cn/uploadBaseDir/content/png/20261223/202612231218161944rx.png\" alt=\"\"><br>",
+   "attachments": []
+  },
   {
    "id": "56520",
    "title": "湖南移动合作电子渠道招募公告",
@@ -865,6 +876,6 @@
  ],
  "section": "hunan",
  "name": "湖南",
- "active": 86,
+ "active": 87,
  "removed": 0
 }

@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-23 13:14",
+ "updated": "2026-12-23 14:39",
  "count": 176,
  "items": [
+  {
+   "id": "56528",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "湖南移动2026年各区域监测情况汇总表",
+   "date": "2026-12-23",
+   "summary": "",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56528.html",
+   "status": "on"
+  },
+  {
+   "id": "56527",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "湖北移动系统升级公告",
+   "date": "2026-12-23",
+   "summary": "尊敬的中国移动湖北公司客户： 为向客户提供更优质的服务，湖北移动将于2026年12月24日22：30至12月25日07：30进行网络系统升级工作。在此期间，将影",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56527.html",
+   "status": "on"
+  },
   {
    "id": "56526",
    "prov": "fujian",
@@ -170,16 +190,6 @@
    "date": "2026-12-21",
    "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年12月7日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56510.html",
-   "status": "on"
-  },
-  {
-   "id": "56509",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "湖北移动十堰分公司2025年湖北无线网网络优化第一批工程基站电磁环境检测结果公开",
-   "date": "2026-12-21",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年12月7日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56509.html",
    "status": "on"
   },
   {
@@ -410,16 +420,6 @@
    "date": "2026-12-16",
    "summary": "尊敬的客户： 因业务优化调整，自2027年1月20日24时起，12580惠到家乐享版（15元包月）业务将下线并停止提供服务，已订购该业务的用户，将为您自动办理退",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56470.html",
-   "status": "on"
-  },
-  {
-   "id": "56468",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于云WIFI尊享包（储备）产品停服的公告",
-   "date": "2026-12-16",
-   "summary": "尊敬的用户： 您好！ 为进一步优化业务服务感知，保障客户知情权，针对部分停服产品进行下线，现将有关事项公告如下： 一、涉及业务 本次涉及 1项产品，产品名称为：",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56468.html",
    "status": "on"
   },
   {
@@ -1895,18 +1895,18 @@
   {
    "section": "hubei",
    "name": "湖北",
-   "count": 1381,
-   "active": 1381,
+   "count": 1382,
+   "active": 1382,
    "removed": 0,
-   "updated": "2026-12-23 10:56"
+   "updated": "2026-12-23 14:39"
   },
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 86,
-   "active": 86,
+   "count": 87,
+   "active": 87,
    "removed": 0,
-   "updated": "2026-12-22 16:05"
+   "updated": "2026-12-23 14:39"
   },
   {
    "section": "guangdong",

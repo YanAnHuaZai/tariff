@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-23 10:56",
- "count": 1381,
+ "updated": "2026-12-23 14:39",
+ "count": 1382,
  "items": [
+  {
+   "id": "56527",
+   "title": "湖北移动系统升级公告",
+   "date": "2026-12-23",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56527.html",
+   "status": "on",
+   "first_seen": "2026-12-23 14:39",
+   "summary": "尊敬的中国移动湖北公司客户： 为向客户提供更优质的服务，湖北移动将于2026年12月24日22：30至12月25日07：30进行网络系统升级工作。在此期间，将影响客户停机、欠费提醒、流量使用提醒及交费后的实时开机。湖北移动提醒您近期办理停机",
+   "content": "<p style=\"text-align:left;background:rgb(255, 255, 255)\"></p>\n<p style=\"background:rgb(255, 255, 255)\"></p>\n<p style=\"background:rgb(255, 255, 255)\">尊敬的中国移动湖北公司客户：</p>\n<p style=\"background:rgb(255, 255, 255)\">&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;为向客户提供更优质的服务，湖北移动将于2026年12月24日22：30至12月25日07：30进行网络系统升级工作。在此期间，将影响客户停机、欠费提醒、流量使用提醒及交费后的实时开机。湖北移动提醒您近期办理停机及交费开机时避开上述时段。由此给您造成的不便，敬请谅解！</p>\n<p style=\"background:rgb(255, 255, 255)\"></p>\n<p style=\"text-align:right;background:rgb(255, 255, 255)\">中国移动通信集团湖北有限公司</p>\n<p style=\"text-align:right;background:rgb(255,255,255)\">2026年12月23日</p>\n<p><br>\n</p>\n<p style=\"color:rgb(51, 51, 51);text-align:right;background:rgb(255, 255, 255)\"></p>\n<p><br>\n</p>\n<p><br>\n</p>\n<div 宋体,nsimsun,simsun\";=\"\" font-size:=\"\" 14px;=\"\" text-wrap:=\"\" wrap;\"=\"\"></div><p style=\"text-align:left\"></p>\n<div><br>\n</div>",
+   "attachments": []
+  },
   {
    "id": "56525",
    "title": "关于“IPTV-游戏风云”频道停止服务的通知",
@@ -11305,6 +11316,6 @@
  ],
  "section": "hubei",
  "name": "湖北",
- "active": 1381,
+ "active": 1382,
  "removed": 0
 }
