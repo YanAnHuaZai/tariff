@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 15:25",
+ "updated": "2026-12-23 17:09",
  "count": 176,
  "items": [
   {
@@ -110,6 +110,16 @@
    "date": "2026-12-22",
    "summary": "乌市分公司2026年新城营业厅引商入柜引入项目于2026年12月21日10：00点开始竞争性谈判，现将中选候选人公示如下： 标段：新城营业厅 中选候选人：兴安盟",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56519.html",
+   "status": "on"
+  },
+  {
+   "id": "56530",
+   "prov": "anhui",
+   "prov_name": "安徽",
+   "title": "关于阜阳移动宽带销户服务流程及营业厅的公示",
+   "date": "2026-12-21",
+   "summary": "一、阜阳移动宽带销户厅信息 阜阳移动各区县主厅均具备宽带销户权限，同时基于渠道服务能力评估，动态开放部分合作营业厅办理权限，具体服务网点将根据区域分布、业务承载",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56530.html",
    "status": "on"
   },
   {
@@ -983,16 +993,6 @@
    "status": "on"
   },
   {
-   "id": "56227",
-   "prov": "anhui",
-   "prov_name": "安徽",
-   "title": "关于阜阳移动宽带销户服务流程及营业厅的公示",
-   "date": "2026-11-13",
-   "summary": "一、阜阳移动宽带销户厅信息 阜阳移动各区县主厅均具备宽带销户权限，同时基于渠道服务能力评估，动态开放部分合作营业厅办理权限，具体服务网点将根据区域分布、业务承载",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56227.html",
-   "status": "on"
-  },
-  {
    "id": "56230",
    "prov": "beijing",
    "prov_name": "北京",
@@ -1855,10 +1855,10 @@
   {
    "section": "anhui",
    "name": "安徽",
-   "count": 395,
-   "active": 395,
+   "count": 396,
+   "active": 396,
    "removed": 0,
-   "updated": "2026-12-04 17:23"
+   "updated": "2026-12-23 17:09"
   },
   {
    "section": "fujian",
