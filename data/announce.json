@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-24 15:17",
+ "updated": "2026-12-24 15:58",
  "count": 176,
  "items": [
+  {
+   "id": "56540",
+   "prov": "jilin",
+   "prov_name": "吉林",
+   "title": "敏感个人信息及未满十四周岁未成年人个人信息处理规则内容",
+   "date": "2026-12-24",
+   "summary": "我们依据《个人信息保护法》《未成年人保护法》《儿童个人信息网络保护规定》《未成年人网络保护条例》等法律法规，特向您清晰、透明地说明我们如何处理敏感个人信息以及未",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56540.html",
+   "status": "on"
+  },
   {
    "id": "56539",
    "prov": "jilin",
@@ -770,16 +780,6 @@
    "date": "2026-11-30",
    "summary": "尊敬的客户： 您好！因公司业务调整，下列资费业务将于2026年12月31日停止提供服务。 涉及调整的资费产品包括但不限于12580彩信、和阅读手机杂志、合作会员",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56310.html",
-   "status": "on"
-  },
-  {
-   "id": "56308",
-   "prov": "jilin",
-   "prov_name": "吉林",
-   "title": "关于中国移动139邮箱部分权益包下线的通知",
-   "date": "2026-11-30",
-   "summary": "尊敬的客户: 为进一步优化业务服务，139邮箱的124项权益包将于2026年11月30日24时起停止提供服务。现将有关事项公告如下: 一、涉及业务 本次涉及13",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56308.html",
    "status": "on"
   },
   {
@@ -1815,10 +1815,10 @@
   {
    "section": "jilin",
    "name": "吉林",
-   "count": 106,
-   "active": 106,
+   "count": 107,
+   "active": 107,
    "removed": 0,
-   "updated": "2026-12-24 15:17"
+   "updated": "2026-12-24 15:58"
   },
   {
    "section": "heilongjiang",
