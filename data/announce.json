@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-24 22:20",
+ "updated": "2026-12-25 00:00",
  "count": 176,
  "items": [
+  {
+   "id": "56544",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于调整合并付费主副卡解绑业务受理渠道 的公告",
+   "date": "2026-12-24",
+   "summary": "尊敬的客户： 为规范合账付费业务管理，强化客户身份核验、保障客户资金与业务信息安全，存在合并付费关系的主副卡解绑业务，自2026年12月25日起调整至自有营业厅",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56544.html",
+   "status": "on"
+  },
   {
    "id": "56540",
    "prov": "jilin",
@@ -440,16 +450,6 @@
    "date": "2026-12-17",
    "summary": "我们依据《个人信息保护法》《未成年人保护法》《儿童个人信息网络保护规定》《未成年人网络保护条例》等法律法规，特向您清晰、透明地说明我们如何处理敏感个人信息以及未",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/ha/index_371_371_detail_56480.html",
-   "status": "on"
-  },
-  {
-   "id": "56479",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "系统升级通知",
-   "date": "2026-12-17",
-   "summary": "为提升服务水平，我公司将于2026年12月21日23:00至12月22日7:00期间对业务系统进行升级。届时，营业厅、银行代收、短信营业厅、网上营业厅、中国移动",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56479.html",
    "status": "on"
   },
   {
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 87,
-   "active": 87,
+   "count": 88,
+   "active": 88,
    "removed": 0,
-   "updated": "2026-12-23 14:39"
+   "updated": "2026-12-25 00:00"
   },
   {
    "section": "guangdong",
