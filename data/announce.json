@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-24 13:17",
+ "updated": "2026-12-24 15:17",
  "count": 176,
  "items": [
+  {
+   "id": "56539",
+   "prov": "jilin",
+   "prov_name": "吉林",
+   "title": "个人信息处理规则",
+   "date": "2026-12-24",
+   "summary": "1.您的通信自由和通信秘密不受侵犯，我们对您的资料和通信信息负有保密义务。但根据法律、行政法规规定，司法、行政机关依法要求我们提供协助和配合，我们应给予协助和配",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56539.html",
+   "status": "on"
+  },
+  {
+   "id": "56538",
+   "prov": "jilin",
+   "prov_name": "吉林",
+   "title": "关于个人信息保护负责人联系方式的公告",
+   "date": "2026-12-24",
+   "summary": "尊敬的客户： 为更好地保护您的个人信息安全，根据国家相关法律法规的要求，我公司已设立个人信息保护负责人，负责监督和管理本公司个人信息保护相关工作。如您对本公司个",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56538.html",
+   "status": "on"
+  },
   {
    "id": "56537",
    "prov": "neimenggu",
@@ -823,16 +843,6 @@
    "status": "on"
   },
   {
-   "id": "56285",
-   "prov": "jilin",
-   "prov_name": "吉林",
-   "title": "关于12580部分产品资费下线的公告",
-   "date": "2026-11-26",
-   "summary": "尊敬的客户： 您好！因业务优化调整，自2026年12月28日24时起，我司12580部分产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56285.html",
-   "status": "on"
-  },
-  {
    "id": "56282",
    "prov": "hebei",
    "prov_name": "河北",
@@ -1060,16 +1070,6 @@
    "date": "2026-11-01",
    "summary": "尊敬的用户，您好！ 因业务发展调整，浙江省内中国移动CMCC和CMCC-WEB公众WLAN网络将于2026年12月31日24时正式全面停止服务，届时将无法登录使",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/zj/index_571_571_detail_56082.html",
-   "status": "on"
-  },
-  {
-   "id": "56065",
-   "prov": "jilin",
-   "prov_name": "吉林",
-   "title": "中国移动通信集团吉林有限公司个人信息处理规则",
-   "date": "2026-10-26",
-   "summary": "尊敬的客户，您好！ 1.您的通信自由和通信秘密不受侵犯，我们对您的客户资料和通信信息负有保密义务。但根据法律、行政法规规定，司法、行政机关依法要求我们提供协助和",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56065.html",
    "status": "on"
   },
   {
@@ -1815,10 +1815,10 @@
   {
    "section": "jilin",
    "name": "吉林",
-   "count": 104,
-   "active": 104,
+   "count": 106,
+   "active": 106,
    "removed": 0,
-   "updated": "2026-12-16 14:49"
+   "updated": "2026-12-24 15:17"
   },
   {
    "section": "heilongjiang",
