@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 15:58",
+ "updated": "2026-12-24 17:48",
  "count": 176,
  "items": [
   {
@@ -310,6 +310,16 @@
    "date": "2026-12-21",
    "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月21日23:00至12月22日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56502.html",
+   "status": "on"
+  },
+  {
+   "id": "56541",
+   "prov": "xinjiang",
+   "prov_name": "新疆",
+   "title": "关于“算力豆产品”升级为“Mobile AI 产品” 的公告",
+   "date": "2026-12-18",
+   "summary": "尊敬的客户： 为持续提升AI服务体验，我公司将对“算力豆”产品升级为“Mobile AI”系列产品（移动Token，简称MT），计划于2027年1月31日前完成",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/xj/index_991_991_detail_56541.html",
    "status": "on"
   },
   {
@@ -1273,16 +1283,6 @@
    "status": "on"
   },
   {
-   "id": "54646",
-   "prov": "xinjiang",
-   "prov_name": "新疆",
-   "title": "关于公布中国移动通信集团新疆有限公司信访工作联系方式的公告",
-   "date": "2026-03-19",
-   "summary": "尊敬的中国移动新疆公司客户： 为进一步贯彻落实《信访工作条例》，畅通信访渠道，有效化解矛盾纠纷，更好的服务群众，现将新疆公司信访工作联系方式公布如下: 信访电话",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/xj/index_991_991_detail_54646.html",
-   "status": "on"
-  },
-  {
    "id": "54543",
    "prov": "jiangxi",
    "prov_name": "江西",
@@ -2007,10 +2007,10 @@
   {
    "section": "xinjiang",
    "name": "新疆",
-   "count": 29,
-   "active": 29,
+   "count": 30,
+   "active": 30,
    "removed": 0,
-   "updated": "2026-10-27 22:09"
+   "updated": "2026-12-24 17:48"
   }
  ]
 }
