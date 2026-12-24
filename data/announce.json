@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-24 09:27",
+ "updated": "2026-12-24 11:21",
  "count": 176,
  "items": [
+  {
+   "id": "56537",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "中国移动内蒙古有限公司巴彦淖尔分公司关于对后旗、杭后2个自控厅店招商项目-招商公告",
+   "date": "2026-12-24",
+   "summary": "中国移动内蒙古有限公司巴彦淖尔分公司关于对后旗、杭后2个自控厅店招商项目，由于一次招商公告供应商报名人数不满足谈判，进行二次招商公告。招商人为中国移动内蒙古有限",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56537.html",
+   "status": "on"
+  },
   {
    "id": "56534",
    "prov": "heilongjiang",
@@ -370,16 +380,6 @@
    "date": "2026-12-18",
    "summary": "中国移动包头分公司2026年昆区等旗县分公司部分自有房屋引商项目于2026年12月16日14：40开始竞争性谈判，现将中选候选人公示如下： 标段名称 中选侯选人",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56484.html",
-   "status": "on"
-  },
-  {
-   "id": "56483",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "中国移动包头分公司2026年部分自营厅引商项目谈判结果公示",
-   "date": "2026-12-18",
-   "summary": "中国移动包头分公司2026年昆区等旗县分公司部分自营厅引商项目于2026年12月15日14：40开始竞争性谈判，现将中选候选人公示如下： 标段名称 中选侯选人 ",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56483.html",
    "status": "on"
   },
   {
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 111,
-   "active": 111,
+   "count": 112,
+   "active": 112,
    "removed": 0,
-   "updated": "2026-12-23 10:56"
+   "updated": "2026-12-24 11:21"
   },
   {
    "section": "liaoning",
