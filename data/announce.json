@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-25 00:00",
+ "updated": "2026-12-25 00:51",
  "count": 176,
  "items": [
+  {
+   "id": "56546",
+   "prov": "anhui",
+   "prov_name": "安徽",
+   "title": "关于调整家庭手机业务资费规则的公告",
+   "date": "2026-12-25",
+   "summary": "尊敬的客户： 您好！为答谢您长期以来对中国移动的理解和支持，自2027年1月1日起，家庭手机业务将在国内全域（不含港澳台）享受主叫0.1元/分钟的优惠资费政策，",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56546.html",
+   "status": "on"
+  },
+  {
+   "id": "56545",
+   "prov": "zhejiang",
+   "prov_name": "浙江",
+   "title": "关于系统升级的业务通告",
+   "date": "2026-12-24",
+   "summary": "尊敬的客户: 为了向您提供更好的服务，我公司将于2026年12月31日22：00至2027年1月1日5：00进行系统升级，其间将停止全省全部业务的受理、提醒、话",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/zj/index_571_571_detail_56545.html",
+   "status": "on"
+  },
   {
    "id": "56544",
    "prov": "hunan",
@@ -993,16 +1013,6 @@
    "status": "on"
   },
   {
-   "id": "56228",
-   "prov": "anhui",
-   "prov_name": "安徽",
-   "title": "关于合肥移动VIP售后服务厅信息更新的公示",
-   "date": "2026-11-19",
-   "summary": "尊敬的客户： 为提供更加优质、便捷的服务，合肥移动在全市设立VIP售后服务中心，VIP售后服务中心提供开户、销户、业务订购、业务退订、解约等综合业务服务。首批V",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56228.html",
-   "status": "on"
-  },
-  {
    "id": "56196",
    "prov": "henan",
    "prov_name": "河南",
@@ -1110,16 +1120,6 @@
    "date": "2026-10-12",
    "summary": "重要提示：请您仔细阅读本规则，粗体标识内容为敏感个人信息、重大风险条款，请重点阅读。本规则用于向您完整告知我们处理您个人信息的全部事项；办理特定业务时，我们会针",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/zj/index_571_571_detail_56487.html",
-   "status": "on"
-  },
-  {
-   "id": "56486",
-   "prov": "zhejiang",
-   "prov_name": "浙江",
-   "title": "《中国移动浙江公司十四周岁以下未成年人个人信息处理规则》",
-   "date": "2026-10-12",
-   "summary": "重要提示：不满十四周岁未成年人（下称“儿童”）的全部个人信息均属于敏感个人信息，本规则粗体内容请监护人务必重点阅读；本规则为专项特别规则，与《中国移动通信集团浙",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/zj/index_571_571_detail_56486.html",
    "status": "on"
   },
   {
@@ -1847,18 +1847,18 @@
   {
    "section": "zhejiang",
    "name": "浙江",
-   "count": 83,
-   "active": 83,
+   "count": 84,
+   "active": 84,
    "removed": 0,
-   "updated": "2026-12-18 17:42"
+   "updated": "2026-12-25 00:51"
   },
   {
    "section": "anhui",
    "name": "安徽",
-   "count": 396,
-   "active": 396,
+   "count": 397,
+   "active": 397,
    "removed": 0,
-   "updated": "2026-12-23 17:09"
+   "updated": "2026-12-25 00:51"
   },
   {
    "section": "fujian",

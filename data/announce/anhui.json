@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23 17:09",
- "count": 396,
+ "updated": "2026-12-25 00:51",
+ "count": 397,
  "items": [
+  {
+   "id": "56546",
+   "title": "关于调整家庭手机业务资费规则的公告",
+   "date": "2026-12-25",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56546.html",
+   "status": "on",
+   "first_seen": "2026-12-25 00:50",
+   "summary": "尊敬的客户： 您好！为答谢您长期以来对中国移动的理解和支持，自2027年1月1日起，家庭手机业务将在国内全域（不含港澳台）享受主叫0.1元/分钟的优惠资费政策，无需设置优惠区域，不再区分优惠区域和非优惠区域。特此公告，详询10086。 附件",
+   "content": "尊敬的客户：<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;您好！为答谢您长期以来对中国移动的理解和支持，自2027年1月1日起，家庭手机业务将在国内全域（不含港澳台）享受主叫0.1元/分钟的优惠资费政策，无需设置优惠区域，不再区分优惠区域和非优惠区域。特此公告，详询10086。<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;附件：<a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261224/20261224141948262CU9.xlsx\" target=\"_blank\" download=\"家庭手机资费调整涉及资费清单.xlsx\">家庭手机资费调整涉及资费清单.xlsx</a><br>\n<div style=\"text-align:right\">中国移动通信集团安徽有限公司</div><div style=\"text-align:right\">2026年12月25日</div>",
+   "attachments": [
+    {
+     "name": "家庭手机资费调整涉及资费清单.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261224/20261224141948262CU9.xlsx"
+    }
+   ]
+  },
   {
    "id": "56530",
    "title": "关于阜阳移动宽带销户服务流程及营业厅的公示",
@@ -3272,6 +3288,6 @@
  ],
  "section": "anhui",
  "name": "安徽",
- "active": 396,
+ "active": 397,
  "removed": 0
 }
