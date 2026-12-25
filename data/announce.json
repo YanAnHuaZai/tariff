@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-25 15:08",
+ "updated": "2026-12-25 17:20",
  "count": 176,
  "items": [
+  {
+   "id": "56549",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于部分资费停售的公告",
+   "date": "2026-12-25",
+   "summary": "尊敬的用户： 您好！ 为深入贯彻以人民为中心的发展思想，全面落实“客户至上”理念，按照工业和信息化部关于“明白办，放心用”文件的相关要求，湖南移动着力加强资费营",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56549.html",
+   "status": "on"
+  },
   {
    "id": "56547",
    "prov": "hubei",
@@ -430,16 +440,6 @@
    "date": "2026-12-18",
    "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月29日0:00至6:00进行相关网络调整工作，届时可能会影响南京、苏州地区移动用户的语音、手机",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56491.html",
-   "status": "on"
-  },
-  {
-   "id": "56485",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于部分资费停售的公告",
-   "date": "2026-12-18",
-   "summary": "尊敬的用户： 您好！ 为深入贯彻以人民为中心的发展思想，全面落实“客户至上”理 念，按照工业和信息化部关于“明白办，放心用”文件的相关要求， 湖南移动着力加强资",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56485.html",
    "status": "on"
   },
   {
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 88,
-   "active": 88,
+   "count": 89,
+   "active": 89,
    "removed": 0,
-   "updated": "2026-12-25 00:00"
+   "updated": "2026-12-25 17:20"
   },
   {
    "section": "guangdong",
