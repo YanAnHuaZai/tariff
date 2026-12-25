@@ -18,8 +18,8 @@
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-25 12:28:03",
-   "changed": true,
+   "fetch": "2026-12-25 15:21:43",
+   "changed": false,
    "add": 7,
    "del": 5,
    "mod": 0,
