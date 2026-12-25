@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-25 08:35",
+ "updated": "2026-12-25 09:56",
  "count": 176,
  "items": [
+  {
+   "id": "56547",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "关于升级新通信会员服务的公告",
+   "date": "2026-12-25",
+   "summary": "尊敬的中国移动湖北公司客户： 自2026年12月25日起，针对湖北移动用户订购新通信会员服务进行升级：新通信钻石会员的“通话升级服务”新增“降噪通话”功能。 已",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56547.html",
+   "status": "on"
+  },
   {
    "id": "56546",
    "prov": "anhui",
@@ -310,16 +320,6 @@
    "date": "2026-12-21",
    "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年12月7日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56511.html",
-   "status": "on"
-  },
-  {
-   "id": "56510",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "湖北移动十堰分公司2025年湖北无线网高铁专网5G基站设备一阶段工程_十堰分公司基站电磁环境检测结果公开",
-   "date": "2026-12-21",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年12月7日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56510.html",
    "status": "on"
   },
   {
@@ -1895,10 +1895,10 @@
   {
    "section": "hubei",
    "name": "湖北",
-   "count": 1382,
-   "active": 1382,
+   "count": 1383,
+   "active": 1383,
    "removed": 0,
-   "updated": "2026-12-23 14:39"
+   "updated": "2026-12-25 09:56"
   },
   {
    "section": "hunan",

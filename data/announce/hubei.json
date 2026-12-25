@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-23 14:39",
- "count": 1382,
+ "updated": "2026-12-25 09:56",
+ "count": 1383,
  "items": [
+  {
+   "id": "56547",
+   "title": "关于升级新通信会员服务的公告",
+   "date": "2026-12-25",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56547.html",
+   "status": "on",
+   "first_seen": "2026-12-25 09:56",
+   "summary": "尊敬的中国移动湖北公司客户： 自2026年12月25日起，针对湖北移动用户订购新通信会员服务进行升级：新通信钻石会员的“通话升级服务”新增“降噪通话”功能。 已订购该会员，可通过中国移动APP搜索“新通信”，或进入“新通话”微信小程序，在“",
+   "content": "<p style=\"text-align:left;background:rgb(255, 255, 255)\"></p>\n<p style=\"background:rgb(255, 255, 255)\"></p>\n<p style=\"background:rgb(255, 255, 255)\">尊敬的中国移动湖北公司客户：</p>\n<p style=\"background:rgb(255, 255, 255)\">&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;自2026年12月25日起，针对湖北移动用户订购新通信会员服务进行升级：新通信钻石会员的“通话升级服务”新增“降噪通话”功能。<br>\n\n&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;已订购该会员，可通过中国移动APP搜索“新通信”，或进入“新通话”微信小程序，在“通话设置”中查看、解锁并配置该功能。<br>\n\n&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;降噪通话使用指南：嘈杂环境，清晰听见每一声，通话中自为您动开启降噪功能，如需关闭该功能可按键78#，开启按键77#。<br>\n\n&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;如您有相关业务疑问，详询拨打10086客服热线、前往当地中国移动营业厅或通过中国移动APP办理。感谢您的理解与支持，我们将持续为您提供更优质、更智能的通信服务。</p>\n<p style=\"background:rgb(255, 255, 255)\"><br>\n</p>\n<p style=\"background:rgb(255, 255, 255)\"></p>\n<p style=\"text-align:right;background:rgb(255, 255, 255)\">中国移动通信集团湖北有限公司</p>\n<p style=\"text-align:right;background:rgb(255,255,255)\">2026年12月25日</p>\n<p><br>\n</p>\n<div 宋体,nsimsun,simsun\";=\"\" font-size:=\"\" 14px;=\"\" text-wrap:=\"\" wrap;\"=\"\"></div><p style=\"text-align:left\"></p>\n<div><br>\n</div>",
+   "attachments": []
+  },
   {
    "id": "56527",
    "title": "湖北移动系统升级公告",
@@ -11316,6 +11327,6 @@
  ],
  "section": "hubei",
  "name": "湖北",
- "active": 1382,
+ "active": 1383,
  "removed": 0
 }
