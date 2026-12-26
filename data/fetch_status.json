@@ -3,15 +3,13 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-26 12:39:52",
-   "changed": false,
-   "add": 2,
+   "fetch": "2026-12-26 14:53:58",
+   "changed": true,
+   "add": 0,
    "del": 0,
    "mod": 0,
-   "rst": 0,
-   "samples": [
-    "福建：校园月享25元优惠（48个月）2档"
-   ]
+   "rst": 40,
+   "samples": []
   },
   {
    "key": "unicom",
@@ -44,7 +42,7 @@
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-26 12:53:41",
+   "fetch": "2026-12-26 14:39:19",
    "changed": false,
    "add": 4,
    "del": 1,
