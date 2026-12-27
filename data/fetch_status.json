@@ -3,8 +3,8 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-27 06:30:15",
-   "changed": true,
+   "fetch": "2026-12-27 08:49:55",
+   "changed": false,
    "add": 2,
    "del": 0,
    "mod": 0,
@@ -29,7 +29,7 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-27 05:42:10",
+   "fetch": "2026-12-27 08:35:20",
    "changed": false,
    "add": 0,
    "del": 12,
