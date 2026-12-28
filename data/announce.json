@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-28 12:51",
+ "updated": "2026-12-28 15:00",
  "count": 176,
  "items": [
+  {
+   "id": "56555",
+   "prov": "yunnan",
+   "prov_name": "云南",
+   "title": "中国移动云南公司十四周岁以下未成年人 个人信息处理规则",
+   "date": "2026-12-28",
+   "summary": "我们依据《个人信息保护法》《未成年人保护法》《儿童个人信息网络保护规定》《未成年人网络保护条例》等法律法规，特向您清晰、透明地说明我们如何处理敏感个人信息以及未",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/yn/index_871_871_detail_56555.html",
+   "status": "on"
+  },
   {
    "id": "56549",
    "prov": "hunan",
@@ -1751,16 +1761,6 @@
    "summary": "尊敬的客户： 您好！ 10月1日至10月7日国庆期间，云南移动网上商城将暂停发货，自2014年9月30日12:00后成功提交的订单将从10月8日（周三）起按下单",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/yn/index_871_871_detail_29913.html",
    "status": "on"
-  },
-  {
-   "id": "29912",
-   "prov": "yunnan",
-   "prov_name": "云南",
-   "title": "关于暂停、下线部分梦网业务的公告",
-   "date": "2014-09-28",
-   "summary": "尊敬的客户： 您好！ 为保证我省梦网业务的有序发展，我公司将于即日起，暂停、下线部分梦网业务的新增定制及点播，具体内容如下： 2014年9月28日梦网暂停、下线",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/yn/index_871_871_detail_29912.html",
-   "status": "on"
   }
  ],
  "provinces": [
@@ -1959,10 +1959,10 @@
   {
    "section": "yunnan",
    "name": "云南",
-   "count": 72,
-   "active": 72,
+   "count": 73,
+   "active": 73,
    "removed": 0,
-   "updated": "2026-10-27 22:09"
+   "updated": "2026-12-28 15:00"
   },
   {
    "section": "xizang",
