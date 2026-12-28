@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-28 17:22",
+ "updated": "2026-12-28 18:12",
  "count": 176,
  "items": [
+  {
+   "id": "56559",
+   "prov": "neimenggu",
+   "prov_name": "内蒙古",
+   "title": "中国移动内蒙古公司关于部分产品停服下线的公告",
+   "date": "2026-12-28",
+   "summary": "尊敬的用户： 您好！ 因业务发展调整，2027年2月1日起，我公司部分产品将停止服务，已订购相关业务将自停服日统一终止，不再产生订购关系，不再产生相关费用。带来",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56559.html",
+   "status": "on"
+  },
   {
    "id": "56558",
    "prov": "jiangsu",
@@ -470,16 +480,6 @@
    "date": "2026-12-18",
    "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月30日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的物联网上网业务的正常",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56492.html",
-   "status": "on"
-  },
-  {
-   "id": "56484",
-   "prov": "neimenggu",
-   "prov_name": "内蒙古",
-   "title": "中国移动包头分公司2026年部分自有房屋引商项目谈判结果公示",
-   "date": "2026-12-18",
-   "summary": "中国移动包头分公司2026年昆区等旗县分公司部分自有房屋引商项目于2026年12月16日14：40开始竞争性谈判，现将中选候选人公示如下： 标段名称 中选侯选人",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56484.html",
    "status": "on"
   },
   {
@@ -1799,10 +1799,10 @@
   {
    "section": "neimenggu",
    "name": "内蒙古",
-   "count": 112,
-   "active": 112,
+   "count": 113,
+   "active": 113,
    "removed": 0,
-   "updated": "2026-12-24 11:41"
+   "updated": "2026-12-28 18:12"
   },
   {
    "section": "liaoning",
@@ -1842,7 +1842,7 @@
    "count": 4372,
    "active": 4372,
    "removed": 0,
-   "updated": "2026-12-28 17:22"
+   "updated": "2026-12-28 18:12"
   },
   {
    "section": "zhejiang",
@@ -1962,7 +1962,7 @@
    "count": 74,
    "active": 74,
    "removed": 0,
-   "updated": "2026-12-28 17:22"
+   "updated": "2026-12-28 18:12"
   },
   {
    "section": "xizang",
