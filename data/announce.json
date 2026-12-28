@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 15:00",
+ "updated": "2026-12-28 16:15",
  "count": 176,
  "items": [
   {
@@ -10,6 +10,16 @@
    "date": "2026-12-28",
    "summary": "我们依据《个人信息保护法》《未成年人保护法》《儿童个人信息网络保护规定》《未成年人网络保护条例》等法律法规，特向您清晰、透明地说明我们如何处理敏感个人信息以及未",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/yn/index_871_871_detail_56555.html",
+   "status": "on"
+  },
+  {
+   "id": "56556",
+   "prov": "shanxi",
+   "prov_name": "山西",
+   "title": "关于对山西移动通信基站环境影响登记表备案及监测情况的公示",
+   "date": "2026-12-25",
+   "summary": "为牢固树立生态文明理念，保护和改善生态环境，保障公众健康，严格贯彻执行《中华人民共和国环境保护法》及《通信基站环境保护工作备忘录》，实现通信行业和环境保护和谐发",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56556.html",
    "status": "on"
   },
   {
@@ -1083,16 +1093,6 @@
    "status": "on"
   },
   {
-   "id": "56083",
-   "prov": "shanxi",
-   "prov_name": "山西",
-   "title": "2026年大同分公司委托加盟店合作伙伴评估引入公告",
-   "date": "2026-11-01",
-   "summary": "本项目为中国移动通信集团山西有限公司【大同】分公司（以下简称：【大同】移动）集中评估引入，评估引入主体为中国移动通信集团山西有限公司【大同】分公司。该项目具备引",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56083.html",
-   "status": "on"
-  },
-  {
    "id": "56082",
    "prov": "zhejiang",
    "prov_name": "浙江",
@@ -1791,10 +1791,10 @@
   {
    "section": "shanxi",
    "name": "山西",
-   "count": 46,
-   "active": 46,
+   "count": 47,
+   "active": 47,
    "removed": 0,
-   "updated": "2026-11-30 18:23"
+   "updated": "2026-12-28 16:15"
   },
   {
    "section": "neimenggu",
