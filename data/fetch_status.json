@@ -17,8 +17,8 @@
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2026-12-29 14:38:26",
-   "changed": false,
+   "fetch": "2026-12-29 12:00:42",
+   "changed": true,
    "add": 5,
    "del": 5,
    "mod": 0,
@@ -46,8 +46,8 @@
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-29 14:29:36",
-   "changed": false,
+   "fetch": "2026-12-29 11:55:00",
+   "changed": true,
    "add": 1,
    "del": 0,
    "mod": 0,
