@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-29 13:03",
+ "updated": "2026-12-29 15:22",
  "count": 176,
  "items": [
+  {
+   "id": "56569",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "湖北移动系统升级公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的中国移动湖北公司客户： 为向客户提供更优质安全的服务，湖北移动计划于12月29日23：00至12月30日08：00期间进行系统维护工作。在此期间掌上营业厅",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56569.html",
+   "status": "on"
+  },
+  {
+   "id": "56568",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "关于2027年1月电费联合会员产品电费券延迟到账的公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的中国移动湖北公司客户： 因系统升级，2027年1月电费联合会员产品对应的电费券无法自动下发，预计将于2027年1月31日前延迟到账，请您耐心等待。如至20",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56568.html",
+   "status": "on"
+  },
+  {
+   "id": "56567",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于部分资费停售的公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的用户： 您好！ 为深入贯彻以人民为中心的发展思想，全面落实“客户至上”理念，按照工业和信息化部关于“明白办，放心用”文件的相关要求，湖南移动着力加强资费营",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56567.html",
+   "status": "on"
+  },
+  {
+   "id": "56566",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于部分资费停售的公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的用户： 您好！ 为深入贯彻以人民为中心的发展思想，全面落实“客户至上”理念，按照工业和信息化部关于“明白办，放心用”文件的相关要求，湖南移动着力加强资费营",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56566.html",
+   "status": "on"
+  },
   {
    "id": "56560",
    "prov": "hunan",
@@ -283,16 +323,6 @@
    "status": "on"
   },
   {
-   "id": "56520",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "湖南移动合作电子渠道招募公告",
-   "date": "2026-12-22",
-   "summary": "我公司为方便用户办理通信业务,购买通信产品，提高服务水平，特组织湖南移动合作电子渠道招募工作，有关事项公告如下： 一、招商项目 与合作商签署代理协议，合作商在授",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56520.html",
-   "status": "on"
-  },
-  {
    "id": "56519",
    "prov": "neimenggu",
    "prov_name": "内蒙古",
@@ -310,16 +340,6 @@
    "date": "2026-12-21",
    "summary": "一、阜阳移动宽带销户厅信息 阜阳移动各区县主厅均具备宽带销户权限，同时基于渠道服务能力评估，动态开放部分合作营业厅办理权限，具体服务网点将根据区域分布、业务承载",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56530.html",
-   "status": "on"
-  },
-  {
-   "id": "56518",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于号码销户后融合宽带同步销户且无法恢复的公告",
-   "date": "2026-12-21",
-   "summary": "尊敬的客户： 融合套餐手机号码欠费销户时，捆绑宽带将同步拆机销户，且无法恢复；销户后号码重新开通，如需继续使用宽带，须按当期在售资费重新申请新装，光猫、机顶盒等",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56518.html",
    "status": "on"
   },
   {
@@ -360,26 +380,6 @@
    "date": "2026-12-21",
    "summary": "尊敬的移动用户： 您好！ 为提升系统性能给客户提供更好的服务，2026年12月24日晚23:00点至次日7:00点我公司将进行系统紧急维护升级，升级期间会停止营",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sd/index_531_531_detail_56513.html",
-   "status": "on"
-  },
-  {
-   "id": "56512",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "湖北移动十堰分公司2024年湖北无线网网络优化第三批工程基站电磁环境检测结果公开",
-   "date": "2026-12-21",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年12月7日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56512.html",
-   "status": "on"
-  },
-  {
-   "id": "56511",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "湖北移动十堰分公司2025年湖北无线网高铁专网5G基站设备二阶段工程_十堰分公司基站电磁环境检测结果公开",
-   "date": "2026-12-21",
-   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年12月7日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56511.html",
    "status": "on"
   },
   {
@@ -1767,10 +1767,10 @@
   {
    "section": "beijing",
    "name": "北京",
-   "count": 1149,
-   "active": 1149,
+   "count": 1150,
+   "active": 1150,
    "removed": 0,
-   "updated": "2026-12-25 20:10"
+   "updated": "2026-12-29 15:22"
   },
   {
    "section": "tianjin",
@@ -1895,18 +1895,18 @@
   {
    "section": "hubei",
    "name": "湖北",
-   "count": 1383,
-   "active": 1383,
+   "count": 1385,
+   "active": 1385,
    "removed": 0,
-   "updated": "2026-12-25 09:56"
+   "updated": "2026-12-29 15:22"
   },
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 90,
-   "active": 90,
+   "count": 92,
+   "active": 92,
    "removed": 0,
-   "updated": "2026-12-29 01:56"
+   "updated": "2026-12-29 15:22"
   },
   {
    "section": "guangdong",
