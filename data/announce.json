@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 14:11",
+ "updated": "2026-12-30 16:00",
  "count": 176,
  "items": [
   {
@@ -50,6 +50,16 @@
    "date": "2026-12-30",
    "summary": "为提高我公司自控营业厅合作商引入效率，计划对中国移动内蒙古有限公司鄂尔多斯分公司东胜区、伊金霍洛旗两处自控厅店进行公开招商。招商人为中国移动内蒙古有限公司鄂尔多",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56581.html",
+   "status": "on"
+  },
+  {
+   "id": "56586",
+   "prov": "shanxi",
+   "prov_name": "山西",
+   "title": "关于银联联合会员权益用户无责办理退订的公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的客户： 您好！因银联联合会员产品权益合作调整，可能对您的权益使用体验造成影响，我们对此深表歉意。如您不再需该业务，现已开通无责免费退订通道，您可致电100",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56586.html",
    "status": "on"
   },
   {
@@ -1083,16 +1093,6 @@
    "status": "on"
   },
   {
-   "id": "56179",
-   "prov": "shanxi",
-   "prov_name": "山西",
-   "title": "吕梁分公司2026年第6批自控厅委托加盟合作伙伴评估引入结果公示",
-   "date": "2026-11-10",
-   "summary": "中国移动通信集团山西有限公司【吕梁】分公司（以下简称：【吕梁】移动）2026年第6批自控厅委托加盟合作伙伴评估引入项目（项目编号：LL202606）已按照相关规",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56179.html",
-   "status": "on"
-  },
-  {
    "id": "56127",
    "prov": "guizhou",
    "prov_name": "贵州",
@@ -1791,10 +1791,10 @@
   {
    "section": "shanxi",
    "name": "山西",
-   "count": 48,
-   "active": 48,
+   "count": 49,
+   "active": 49,
    "removed": 0,
-   "updated": "2026-12-29 17:26"
+   "updated": "2026-12-30 16:00"
   },
   {
    "section": "neimenggu",
