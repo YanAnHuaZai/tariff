@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 09:25",
+ "updated": "2026-12-31 10:50",
  "count": 176,
  "items": [
   {
@@ -20,6 +20,16 @@
    "date": "2026-12-31",
    "summary": "尊敬的用户： 按照上级部门相关要求，现将我公司已完成的通信基站电磁辐射环境监测结果予以公开，后续将定期滚动更新。相关基站备案登记信息可登陆“北京市人民政府北京市",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/bj/index_100_100_detail_56592.html",
+   "status": "on"
+  },
+  {
+   "id": "56594",
+   "prov": "hainan",
+   "prov_name": "海南",
+   "title": "海南移动流量、硬件、宽带等业务延期下线公告",
+   "date": "2026-12-30",
+   "summary": "尊敬的海南移动客户： 您好！感谢您长期以来对中国移动的支持。因业务调整安排，原定于2026年12月31日正式下线的流量、硬件、宽带类等活动产品将延期下线，具体下",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56594.html",
    "status": "on"
   },
   {
@@ -790,16 +800,6 @@
    "date": "2026-12-04",
    "summary": "尊敬的客户， 您好！根据《中华人民共和国生态环境法典》（2026年3月12日第十四届全国人民代表大会第四次会议通过，2026年8月15日起实施）、《国务院关于修",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56351.html",
-   "status": "on"
-  },
-  {
-   "id": "56350",
-   "prov": "hainan",
-   "prov_name": "海南",
-   "title": "关于中国移动超级基站和应急卫星网能力升级工程（海南节点单项工程-三亚、白沙区域）竣工环境保护验收公示的公告",
-   "date": "2026-12-04",
-   "summary": "尊敬的客户， 您好！根据《中华人民共和国生态环境法典》（2026年3月12日第十四届全国人民代表大会第四次会议通过，2026年8月15日起实施）、《国务院关于修",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56350.html",
    "status": "on"
   },
   {
@@ -1927,10 +1927,10 @@
   {
    "section": "hainan",
    "name": "海南",
-   "count": 648,
-   "active": 648,
+   "count": 649,
+   "active": 649,
    "removed": 0,
-   "updated": "2026-12-21 10:12"
+   "updated": "2026-12-31 10:50"
   },
   {
    "section": "chongqing",
