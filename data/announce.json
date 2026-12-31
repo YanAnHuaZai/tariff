@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31 14:02",
+ "updated": "2026-12-31 15:30",
  "count": 176,
  "items": [
+  {
+   "id": "56597",
+   "prov": "heilongjiang",
+   "prov_name": "黑龙江",
+   "title": "关于黑龙江移动公司新建基站环评信息内容公示",
+   "date": "2026-12-31",
+   "summary": "各地市新建基站环评信息详见以下云盘链接: 1、大庆： 链接：https://yun.139.com/shareweb/#/g/i/2zZhsffJwgr8o 提",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56597.html",
+   "status": "on"
+  },
   {
    "id": "56596",
    "prov": "xinjiang",
@@ -480,16 +490,6 @@
    "date": "2026-12-21",
    "summary": "一、阜阳移动宽带销户厅信息 阜阳移动各区县主厅均具备宽带销户权限，同时基于渠道服务能力评估，动态开放部分合作营业厅办理权限，具体服务网点将根据区域分布、业务承载",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56530.html",
-   "status": "on"
-  },
-  {
-   "id": "56516",
-   "prov": "heilongjiang",
-   "prov_name": "黑龙江",
-   "title": "关于黑龙江移动系统升级优化的公告（2026-12）",
-   "date": "2026-12-21",
-   "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月23日、25日每日凌晨0:00至5:00进行系统升级，期间将影响全省用户高清语音、手机",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56516.html",
    "status": "on"
   },
   {
@@ -1823,10 +1823,10 @@
   {
    "section": "heilongjiang",
    "name": "黑龙江",
-   "count": 133,
-   "active": 133,
+   "count": 134,
+   "active": 134,
    "removed": 0,
-   "updated": "2026-12-30 14:11"
+   "updated": "2026-12-31 15:30"
   },
   {
    "section": "shanghai",
