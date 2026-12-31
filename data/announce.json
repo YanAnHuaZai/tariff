@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31 08:15",
+ "updated": "2026-12-31 09:25",
  "count": 176,
  "items": [
+  {
+   "id": "56593",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "中国移动通信集团湖北公司2027年省级行业短信储备代理商招募公告",
+   "date": "2026-12-31",
+   "summary": "一、合作内容 现诚招行业短信代理商，需拥有一定规模的销售团队或者销售网络，具有丰富的行业短信客户资源，与湖北移动进行集团短信业务合作，完成本省业务销售及行业应用",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56593.html",
+   "status": "on"
+  },
   {
    "id": "56592",
    "prov": "beijing",
@@ -410,16 +420,6 @@
    "date": "2026-12-23",
    "summary": "阿尔山市分公司2026年3家委托加盟店引入项目于2026年10月13日10：30点开始竞争性谈判，现将中选候选人公示如下： 标段：明水委托加盟店 中选候选人：阿",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56524.html",
-   "status": "on"
-  },
-  {
-   "id": "56523",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "2026年湖北移动电子渠道合作招募公告",
-   "date": "2026-12-23",
-   "summary": "【携手共创数字未来，诚邀您加入湖北移动互联网合作新篇章！】 为进一步提升用户服务体验，拓宽通信业务与产品的电子销售渠道，湖北移动现面向全社会公开招募电子渠道合作",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56523.html",
    "status": "on"
   },
   {
@@ -1895,10 +1895,10 @@
   {
    "section": "hubei",
    "name": "湖北",
-   "count": 1385,
-   "active": 1385,
+   "count": 1386,
+   "active": 1386,
    "removed": 0,
-   "updated": "2026-12-29 15:22"
+   "updated": "2026-12-31 09:25"
   },
   {
    "section": "hunan",
