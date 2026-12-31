@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-31 11:38",
+ "updated": "2026-12-31 14:02",
  "count": 176,
  "items": [
+  {
+   "id": "56596",
+   "prov": "xinjiang",
+   "prov_name": "新疆",
+   "title": "关于移动气象业务下线的公告",
+   "date": "2026-12-31",
+   "summary": "尊敬的中国移动客户： 感谢您长期以来对中国移动业务的支持与厚爱！因业务策略调整，我公司将于2027年1月31日正式下线移动气象业务。 为减少业务下线对您使用的影",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/xj/index_991_991_detail_56596.html",
+   "status": "on"
+  },
+  {
+   "id": "56595",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于骑士卡中骑行险权益下线公告",
+   "date": "2026-12-31",
+   "summary": "尊敬的客户： 因权益合作方产品调整，神州行骑士卡所含原骑行险权益，将于2027年1月14日下线。如您已办理神州行骑士卡，骑士险权益尚在有效期内但还未领取骑行险，",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56595.html",
+   "status": "on"
+  },
   {
    "id": "56593",
    "prov": "hubei",
@@ -220,16 +240,6 @@
    "date": "2026-12-29",
    "summary": "尊敬的湖南移动用户: 为进一步落实提质增效的工作要求，规范资费结构，我司将于2027年1月1日起停止娄底地区的“【权益超市】移动看家包（月包）（免预存）20元/",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56560.html",
-   "status": "on"
-  },
-  {
-   "id": "56577",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于任我选系列会员产品权益调整的公告",
-   "date": "2026-12-28",
-   "summary": "尊敬的客户： 因合作权益方供货调整，我公司将于2027年1月1日针对腾讯视频VIP月卡做如下调整： 1、原加价5元，调整为需支付3元领取腾讯视频VIP月会员，涉",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56577.html",
    "status": "on"
   },
   {
@@ -1283,16 +1293,6 @@
    "status": "on"
   },
   {
-   "id": "55062",
-   "prov": "xinjiang",
-   "prov_name": "新疆",
-   "title": "关于留言业务焕新升级的公告",
-   "date": "2026-05-15",
-   "summary": "尊敬的客户： 感谢您一直以来对中国移动和留言、来电管家业务的关注与支持！为统一业务品牌标识、优化客户服务感知，相关业务将统一焕新更名，具体事项公告如下： 一、业",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/xj/index_991_991_detail_55062.html",
-   "status": "on"
-  },
-  {
    "id": "54951",
    "prov": "liaoning",
    "prov_name": "辽宁",
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4378,
-   "active": 4378,
+   "count": 4379,
+   "active": 4379,
    "removed": 0,
-   "updated": "2026-12-29 17:26"
+   "updated": "2026-12-31 14:02"
   },
   {
    "section": "zhejiang",
@@ -2007,10 +2007,10 @@
   {
    "section": "xinjiang",
    "name": "新疆",
-   "count": 30,
-   "active": 30,
+   "count": 31,
+   "active": 31,
    "removed": 0,
-   "updated": "2026-12-24 17:48"
+   "updated": "2026-12-31 14:02"
   }
  ]
 }
