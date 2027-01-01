@@ -3,18 +3,21 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2027-01-01 17:00:46",
-   "changed": false,
+   "fetch": "2027-01-01 19:14:02",
+   "changed": true,
    "add": 0,
-   "del": 0,
+   "del": 13,
    "mod": 0,
-   "rst": 2,
-   "samples": []
+   "rst": 0,
+   "samples": [
+    "北京：信用购机承诺消费预存得AI手机-40档（36月）",
+    "重庆：AI体育电竞月包"
+   ]
   },
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2027-01-01 17:00:36",
+   "fetch": "2027-01-01 19:12:18",
    "changed": false,
    "add": 3,
    "del": 11,
@@ -29,8 +32,8 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2027-01-01 16:53:17",
-   "changed": true,
+   "fetch": "2027-01-01 19:04:02",
+   "changed": false,
    "add": 5,
    "del": 60,
    "mod": 0,
