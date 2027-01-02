@@ -3,8 +3,8 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2027-01-02 04:55:47",
-   "changed": true,
+   "fetch": "2027-01-02 07:10:31",
+   "changed": false,
    "add": 3,
    "del": 0,
    "mod": 0,
@@ -16,7 +16,7 @@
   {
    "key": "unicom",
    "name": "中国联通",
-   "fetch": "2027-01-02 04:50:35",
+   "fetch": "2027-01-02 07:15:10",
    "changed": false,
    "add": 3,
    "del": 11,
@@ -31,14 +31,14 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2027-01-02 04:45:39",
+   "fetch": "2027-01-02 07:01:04",
    "changed": true,
    "add": 1,
    "del": 0,
    "mod": 0,
    "rst": 0,
    "samples": [
-    "广东：固话选号优惠（低消）"
+    "四川：AI权益专属赠费20元/月"
    ]
   },
   {
